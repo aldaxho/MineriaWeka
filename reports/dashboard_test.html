@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Weka</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --panel: #ffffff;
+      --text: #20242c;
+      --muted: #667085;
+      --line: #d7dce5;
+      --accent: #145c9e;
+      --accent-2: #0f766e;
+      --danger: #b42318;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Segoe UI, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      padding: 18px 28px;
+      border-bottom: 1px solid var(--line);
+      background: var(--panel);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    h1 { margin: 0; font-size: 22px; font-weight: 600; }
+    main { max-width: 1180px; margin: 0 auto; padding: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .span-4 { grid-column: span 4; }
+    .span-6 { grid-column: span 6; }
+    .span-8 { grid-column: span 8; }
+    .span-12 { grid-column: span 12; }
+    label { display: block; font-weight: 600; margin-bottom: 6px; }
+    input[type="file"], input[type="text"], textarea, select {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 10px;
+      font: inherit;
+      background: #fff;
+      color: var(--text);
+    }
+    textarea { min-height: 220px; resize: vertical; }
+    .hint { color: var(--muted); font-size: 13px; margin-top: 6px; }
+    .btn {
+      border: 0;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      padding: 11px 16px;
+      cursor: pointer;
+    }
+    .checks { display: flex; gap: 14px; flex-wrap: wrap; }
+    .checks label { font-weight: 400; display: flex; align-items: center; gap: 6px; margin: 0; }
+    .metric { font-size: 28px; font-weight: 600; margin-top: 4px; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    .bar { height: 12px; background: #e5e7eb; border-radius: 20px; overflow: hidden; }
+    .bar span { display: block; height: 100%; background: var(--accent-2); }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .links a { color: var(--accent); font-weight: 600; }
+    .error { border-color: #fecdca; background: #fff4f2; color: var(--danger); }
+    @media (max-width: 820px) {
+      .span-4, .span-6, .span-8 { grid-column: span 12; }
+      main { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dashboard de limpieza y Weka</h1>
+    <span>TXT -> Excel, CSV, ARFF y modelos</span>
+  </header>
+  <main>
+<div class="grid">
+  <section class="card span-4"><div>Filas originales</div><div class="metric">4479</div></section>
+  <section class="card span-4"><div>Filas limpias</div><div class="metric">4430</div></section>
+  <section class="card span-4"><div>Filas eliminadas</div><div class="metric">49</div></section>
+
+  <section class="card span-12">
+    <div class="links">
+      <a href="/file/output/datos_limpios.xlsx">Excel limpio</a>
+      <a href="/file/output/datos_limpios.csv">CSV limpio</a>
+      <a href="/file/output/datos_limpios.arff">ARFF para Weka</a>
+      <a href="/file/reports/reporte_limpieza.txt">Reporte limpieza</a>
+      <a href="/file/reports/resumen_modelos.csv">Resumen modelos</a>
+      <a href="/">Nuevo procesamiento</a>
+    </div>
+  </section>
+
+  <section class="card span-6">
+    <h2>Variable objetivo</h2>
+    <div class="table-wrap"><table><thead><tr><th>Clase</th><th>Filas</th><th>Distribucion</th></tr></thead><tbody><tr><td>Graduado</td><td>2212</td><td><div class='bar'><span style='width:100.0%'></span></div></td></tr><tr><td>Desercion</td><td>1423</td><td><div class='bar'><span style='width:64.3%'></span></div></td></tr><tr><td>Inscrito</td><td>795</td><td><div class='bar'><span style='width:35.9%'></span></div></td></tr></tbody></table></div>
+  </section>
+  <section class="card span-6">
+    <h2>Nulos detectados</h2>
+    <div class="table-wrap"><table><thead><tr><th>Columna</th><th>Nulos</th><th>Impacto</th></tr></thead><tbody><tr><td>variable_objetivo</td><td>25</td><td><div class='bar'><span style='width:100.0%'></span></div></td></tr><tr><td>orden_postulacion</td><td>24</td><td><div class='bar'><span style='width:96.0%'></span></div></td></tr><tr><td>genero</td><td>24</td><td><div class='bar'><span style='width:96.0%'></span></div></td></tr><tr><td>estado_civil</td><td>1</td><td><div class='bar'><span style='width:4.0%'></span></div></td></tr><tr><td>asistencia_diurna_nocturna</td><td>1</td><td><div class='bar'><span style='width:4.0%'></span></div></td></tr><tr><td>id_est</td><td>0</td><td><div class='bar'><span style='width:0.0%'></span></div></td></tr><tr><td>modalidad_postulacion</td><td>0</td><td><div class='bar'><span style='width:0.0%'></span></div></td></tr><tr><td>titulacion_previa</td><td>0</td><td><div class='bar'><span style='width:0.0%'></span></div></td></tr><tr><td>nivel_educativo_madre</td><td>0</td><td><div class='bar'><span style='width:0.0%'></span></div></td></tr><tr><td>nivel_educativo_padre</td><td>0</td><td><div class='bar'><span style='width:0.0%'></span></div></td></tr><tr><td>ocupacion_madre</td><td>0</td><td><div class='bar'><span style='width:0.0%'></span></div></td></tr><tr><td>carrera_curso</td><td>0</td><td><div class='bar'><span style='width:0.0%'></span></div></td></tr></tbody></table></div>
+  </section>
+
+  <section class="card span-12">
+    <h2>Resultados Weka</h2>
+    <div class="table-wrap"><table><thead><tr><th>Algoritmo</th><th>Correctas</th><th>Incorrectas</th></tr></thead><tbody><tr><td>ZeroR</td><td>49.9323%</td><td>50.0677%</td></tr><tr><td>J48</td><td>85.7562%</td><td>14.2438%</td></tr><tr><td>RandomForest</td><td>100%</td><td>0%</td></tr></tbody></table></div>
+  </section>
+
+  <section class="card span-12">
+    <h2>Vista previa limpia</h2>
+    <div class="table-wrap"><table><thead><tr><th>id_est</th><th>estado_civil</th><th>modalidad_postulacion</th><th>orden_postulacion</th><th>carrera_curso</th><th>asistencia_diurna_nocturna</th><th>titulacion_previa</th><th>nacionalidad</th></tr></thead><tbody><tr><td>257</td><td>Soltero</td><td>2a_fase_contingente_general</td><td>5</td><td>Diseno_de_animacion_y_multimedia</td><td>Diurno</td><td>Educacion_secundaria</td><td>Portugues</td></tr><tr><td>258</td><td>Soltero</td><td>Estudiante_internacional_(licenciatura)</td><td>1</td><td>Turismo</td><td>Diurno</td><td>Educacion_secundaria</td><td>Portugues</td></tr><tr><td>259</td><td>Soltero</td><td>1a_fase_contingente_general</td><td>5</td><td>Diseno_de_comunicacion</td><td>Diurno</td><td>Educacion_secundaria</td><td>Portugues</td></tr><tr><td>513</td><td>Soltero</td><td>2a_fase_contingente_general</td><td>2</td><td>Periodismo_y_comunicacion</td><td>Diurno</td><td>Educacion_secundaria</td><td>Portugues</td></tr><tr><td>514</td><td>Casado</td><td>Mayores_de_23_anos</td><td>1</td><td>Servicio_social_(nocturno)</td><td>Nocturno</td><td>Educacion_secundaria</td><td>Portugues</td></tr><tr><td>515</td><td>Casado</td><td>Mayores_de_23_anos</td><td>1</td><td>Administracion_(nocturno)</td><td>Nocturno</td><td>Educacion_basica_3er_ciclo</td><td>Portugues</td></tr><tr><td>769</td><td>Soltero</td><td>1a_fase_contingente_general</td><td>1</td><td>Enfermeria</td><td>Diurno</td><td>Educacion_secundaria</td><td>Portugues</td></tr><tr><td>770</td><td>Soltero</td><td>3a_fase_contingente_general</td><td>4</td><td>Turismo</td><td>Diurno</td><td>Educacion_secundaria</td><td>Portugues</td></tr></tbody></table></div>
+  </section>
+</div>
+</main>
+</body>
+</html>

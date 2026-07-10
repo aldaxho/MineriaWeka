@@ -1,0 +1,5 @@
+algoritmo,clasificador,validacion,correctamente_clasificadas_pct,incorrectamente_clasificadas_pct,archivo_resultado
+ZeroR,weka.classifiers.rules.ZeroR,10-fold cross-validation,49.9323,50.0677,C:\Users\aldo\Documents\ExamenSoporte\reports\weka_ZeroR.txt
+J48,weka.classifiers.trees.J48,10-fold cross-validation,75.2822,24.7178,C:\Users\aldo\Documents\ExamenSoporte\reports\weka_J48.txt
+RandomForest,weka.classifiers.trees.RandomForest,10-fold cross-validation,75.4628,24.5372,C:\Users\aldo\Documents\ExamenSoporte\reports\weka_RandomForest.txt
+NaiveBayes,weka.classifiers.bayes.NaiveBayes,10-fold cross-validation,69.9774,30.0226,C:\Users\aldo\Documents\ExamenSoporte\reports\weka_NaiveBayes.txt

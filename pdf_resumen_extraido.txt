@@ -1,0 +1,372 @@
+--- PAGINA 1 ---
+Mineria de datos y big data
+Ing. Monica Aranibar Quiroz
+Msc en Informática
+
+--- PAGINA 2 ---
+Investigar
+● Fundamentos de ciencia de datos
+○ Definición, objetivos y relación con estadística, informática y aprendizaje automático.
+○ Diferencia entre ciencia de datos, minería de datos .
+● Metodología KDD
+○ Fases: selección, preprocesamiento, transformación, minería, evaluación e interpretación.
+○ Ejemplos de aplicación en proyectos educativos o empresariales.
+● Fuentes y tipos de datos
+○ Datos estructurados, semiestructurados y no estructurados.
+○ Ejemplos: registros académicos, logs administrativos, encuestas, imágenes.
+● Preprocesamiento y calidad
+○ Técnicas de limpieza, normalización y reducción.
+○ Importancia de la calidad de datos para resultados confiables.
+● Algoritmos y técnicas
+○ Clasificación, clustering, reglas de asociación, regresión.
+○ Herramientas prácticas: Python (scikit-learn, pandas), Weka, RapidMiner.
+● Evaluación y métricas
+○ Validación cruzada y comparación de modelos.
+● Aplicaciones prácticas
+○ Casos en educación: análisis de ocupación de aulas, predicción de rendimiento estudiantil.
+● Ética y privacidad
+○ Uso responsable de datos personales.
+○ Normativas y buenas prácticas institucionales.
+
+--- PAGINA 3 ---
+
+
+--- PAGINA 4 ---
+Ciencia de datos (Data Science)
+La ciencia de datos (data science) es
+una disciplina que combina
+matemáticas, estadística,
+programación y conocimientos de un
+sector específico para extraer
+conocimiento útil a partir de grandes
+cantidades de datos , para descubrir
+conocimiento util para la toma de
+desiciones
+
+--- PAGINA 5 ---
+Componentes
+1) Datos pueden ser estructurados y no estructurados
+2) Herramientas y tecnologias
+Herramientas como por ejemplo lenguajes de programación como ser Weka , Rstudio ,
+python
+Tecnologia : Maching lerning , algorimos supervisados y no supervisados
+3) Aplicaciones : Negocios ejemplo predecir ventas ,Salud Diagnostico predictivo o analisis de
+imagenes, Finanzas Deteccion de fraudes
+
+--- PAGINA 6 ---
+Proceso KDD etapas
+Proceso KDD
+(Knowledge
+Discovery in
+Database)
+descubrimiento de
+conocimiento en
+bases de datos
+para la obtencion
+de conocimiento
+
+--- PAGINA 7 ---
+Procesos del KDD
+Dominio del problema
+1) ¿Cual es el propósito general del análisis?
+2) ¿Qué decisiones o acciones se derivan de los resultados obtenidos?
+3) ¿Que tipo de conocimiento se espera descubrir ?
+4) ¿Quienes son los principales interesados y que esperan del proceso ?
+Ejemplo
+● Propósito
+Identificar los estudiantes que corren el riesgo de abandonar los estudios
+● Conocimiento que se quiere obtener
+¿Qué factores contribuyen el abandono ?
+¿Qué estudiantes tienen mayor probabilidad de abandonar ?
+● Resultado
+Crear un modelo que clasifique a los estudiantes en riesgo
+
+--- PAGINA 8 ---
+Dominio del problema
+1) ¿Cual es el problema específico que estamos queriendo resolver ?
+Estamos tratando de predecir las ventas mensuales de una tienda minorista
+en función de factores como el historico de ventas, el precio de los productos
+y la inversión pública
+2) ¿ Es factible lograr nuestros objetivos con los datos disponibles? ¿como
+podemos alcanzar?
+3) ¿cuales son los beneficios si nuestra solución funciona y cuales son las
+consecuencias si falla ?
+4) ¿Que tipo de problema se va a resolver : Predictivo / Descriptivo?
+5) ¿Identificar el objetivo será de predecir, segmentar ,... ?
+6) ¿De donde vendrán los datos cuanto cuesta conseguirlos?
+
+--- PAGINA 9 ---
+Selección
+Definición del dominio
+● Determinar el área de estudio (ej. ocupación de aulas, rendimiento académico, inscripciones).
+Fuentes de datos ( internas o externas)
+● Identificar dónde están los datos: bases institucionales, registros administrativos, encuestas,
+sensores, logs.
+Relevancia de atributos
+● Seleccionar variables que realmente aporten al análisis (ej. calificaciones promedio, porcentaje
+de asistencia,situación económica, materias inscritas vs las aprobadas, pausas en el estudio).
+● Cuales son las variables que no voy a ocupar para tal efecto
+Volumen y representatividad
+● Asegurar que el dataset sea suficientemente grande y representativo para obtener patrones
+confiables.
+
+--- PAGINA 10 ---
+Fase de la limpieza
+Explorar los datos para ver datos faltantes, datos repetidos, inconsistencias en los datos , valores extremos en calificaciones .
+Existen métodos estadísticos para explorar la distribución e identificar caracteristicas de los datos
+Acciones a tomar
+Completar datos faltantes
+Limpiar datos duplicados
+Corregir valores extremos
+Unificar formatos y medidas
+Preguntarse :
+¿Hay valores atipicos o errores en los datos ?
+¿Los datos son homogeneos ?
+¿Como se integraran datos de multiples fuentes?
+
+--- PAGINA 11 ---
+tratamiento de valores faltantes o anómalos, así como también se deben establecer condiciones y restricciones para asegurar que solo se
+utilicen los datos de interés.
+
+--- PAGINA 12 ---
+
+
+--- PAGINA 13 ---
+Limpieza - integracion
+
+--- PAGINA 14 ---
+Enriquecer los datos
+El enriquecimiento de los datos consiste en mejorar la información original de
+un conjunto de datos mediante la incorporación de información externa o
+derivada
+ejemplo de la Fecha de nacimiento se puede sacar la edad
+- Demográfico : Edad, género , procedencia
+- Geográfico : Procedencia , distancia al campus ,lugar de nacimiento
+- De dominio : Datos climatologicos, datos del mercado, datos tecnologicos
+
+--- PAGINA 15 ---
+Limpieza - Analisis exploratorio
+Este análisis se hace para comprender mejor las características de los datos y se
+hace un análisis exploratorio con relación a la edad y salario horas de trabajos
+
+--- PAGINA 16 ---
+
+
+--- PAGINA 17 ---
+
+
+--- PAGINA 18 ---
+Transformación de datos
+La transformación de datos es una de las etapas del KKD , en donde se modifica la estructura o
+representación de los datos, haciendolos mas adecuados para su análisis y modelado.
+Mejora los datos procesado, con el fin de encontrar características útiles para representar los
+datos, dependiendo de la meta del proceso.
+a) Eliminación de valores ausentes
+b) Reducción de dimensiones
+c) Aumento de dimensiones
+d) Discretizar atributos
+e) Numerizacion de atributos
+f) Normalización de atributos
+
+--- PAGINA 19 ---
+Eliminación de valores
+ausentes
+
+--- PAGINA 20 ---
+Reducción de dimensión
+1. Selección de Atributos
+2. Análisis de Componentes Principales (PAC) Reduce la dimensión
+preservando la varianza
+
+--- PAGINA 21 ---
+Aumento de la dimensión
+
+--- PAGINA 22 ---
+Discretizar Atributos
+Se convierte una variable continua en una variable categorica dividiendo el rango
+de valores en intervalos definidos
+
+--- PAGINA 23 ---
+
+
+--- PAGINA 24 ---
+
+
+--- PAGINA 25 ---
+Normalización (transformación)
+Ajusta los valores de las variables para que se encuentre en un rango común o
+sigan una distribución uniforme. Esta para dar a todos los atributos un peso igual
+facilitando de este modo las comparaciones de los atributos, independiente de la
+unidad de medida de ellos
+Técnicas comunes
+1) Normalización Mini-Max
+2) Normalización Z
+3) Normalización Logistica
+4) Normalización Logaritmica
+
+--- PAGINA 26 ---
+Normalización Mini-Max
+
+--- PAGINA 27 ---
+Normalización Z
+
+--- PAGINA 28 ---
+
+
+--- PAGINA 29 ---
+Reduccion de dimensionalidad
+Este proceso tiene como objeto disminuir el número de atributos, manteniendo la
+mayor cantidad de información relevante
+Técnicas
+Selección de atributos : Elimina las variables menos relevantes
+Análisis de componentes principales : Reduce las dimensiones preservando la
+varianza
+
+--- PAGINA 30 ---
+Selecion de variables
+La seleccion de variables es una tecninca que identifica y selecciona las variables
+mas significativas del conjunto de datos original eliminando las que son
+redundantes o tienen poco valor
+Se utiliza los criterios de
+Correlación Mide la fuerza y direccion de relaciones entre variables, se mide con
+pirson y cae con rango de [-1,1] donde las variables están más cercano a 1 es
+más fuerte la correlacionadas
+Consistencia : Evalúa estabilidad temporal a través de desviación estándar
+coeficiente de variación o repetibilidad,
+
+--- PAGINA 31 ---
+Tarea revisar cómo es la aplicación de los métodos
+de selección de variables
+Método de selección de variables
+● Filtrado por correlación
+● Filtrado por eliminación de variables
+
+--- PAGINA 32 ---
+Tarea en los datos entregados
+Limpieza de los datos
+-Eliminar duplicados: revisar si hay registros repetidos y decidir si se eliminan o consolidan.
+● Manejo de valores faltantes: imputar con la media, mediana, moda o eliminar filas/columnas según el caso.
+● Corrección de formatos: unificar fechas, unidades de medida, mayúsculas/minúsculas.
+● Normalización de texto: quitar espacios extra, acentos o caracteres especiales.
+Análisis Exploratorio
+● Distribución de variables: calcular medidas de tendencia central (media, mediana, moda) y dispersión (rango, desviación
+estándar, varianza).
+● Visualización inicial: usar histogramas, diagramas de caja y gráficos de dispersión para observar la forma de los datos.
+● Detección de valores atípicos: identificar outliers y discutir si deben eliminarse o analizarse aparte.
+● Normalizar alguna variable por uno de los metodos revisados
+
+--- PAGINA 33 ---
+Minería de datos
+La minería de datos (o data mining) es el proceso de analizar
+grandes volúmenes de datos para descubrir patrones ocultos,
+anomalías y correlaciones. Combina estadística, inteligencia artificial
+y aprendizaje automático (machine learning) para transformar datos
+crudos en información útil y predictiva para la toma de decisiones
+
+--- PAGINA 34 ---
+Método predictivos
+Los métodos predictivos o también llamado aprendizaje supervisado usan
+algoritmos para estimar valores futuros de variables de interés que se llaman
+variables dependientes (Y) a partir de variables independientes o predictivas (X)
+
+--- PAGINA 35 ---
+
+
+--- PAGINA 36 ---
+Métodos predictivos
+En el mundo del Machine Learning y la analítica de datos, los métodos predictivos se dividen
+principalmente en dos grandes ramas según el tipo de resultado que queremos obtener:
+Clasificación y Regresión.
+Clasificación : Asigna etiquetas o categorías a cada instancia
+de un conjunto de datos basados en sus características
+Regresión : la regresión se usa para predecir valores continuos
+en lugar de categóricos.
+
+--- PAGINA 37 ---
+Metodo de clasificacion
+El objetivo de la clasificación es asignar una etiqueta o categoría discreta a una entrada de datos. En
+palabras sencillas: responde a
+preguntas de tipo "sí o no", "A, B o C".
+● ¿Cómo funciona?: El algoritmo traza una línea o frontera de decisión para separar los datos en
+diferentes grupos.
+● Tipos:
+○ Binaria: Solo dos opciones (ej. Spam o No Spam, Aprobado o Reprobado).
+○ Multiclase: Tres o más opciones (ej. Clasificar un animal en Perro, Gato o Ave).
+● Algoritmos comunes: Regresión Logística, Árboles de Decisión, Random Forest, Máquinas de
+Vectores de Soporte (SVM) y Teorema de Bayes.
+
+--- PAGINA 38 ---
+Metodo de regresion
+El objetivo de la regresión es predecir un valor numérico continuo. En lugar de
+elegir una etiqueta, el modelo calcula una cantidad exacta.
+● ¿Cómo funciona?: El algoritmo intenta encontrar una línea, curva o
+hiperplano que se ajuste lo mejor posible a la tendencia de los datos
+históricos para proyectar valores futuros.
+● Algoritmos comunes: Regresión Lineal, Regresión Polinomial, Árboles de
+Decisión para regresión y Support Vector Regression (SVR).
+
+--- PAGINA 39 ---
+
+
+--- PAGINA 40 ---
+
+
+--- PAGINA 41 ---
+Clasificación por Bayes
+
+--- PAGINA 42 ---
+Clasificación por el teorema de Bayes
+
+--- PAGINA 43 ---
+Clasificación por Bayes
+
+--- PAGINA 44 ---
+
+
+--- PAGINA 45 ---
+
+
+--- PAGINA 46 ---
+Pasos
+1) Calcular la probabilidad a priori de P(H) y P(X)
+P(H) = P(jugar=si) = 9/14 = 0.64
+P(X) = P(jugar = no) = 5/14 = 0.36
+
+--- PAGINA 47 ---
+Probabilidad a posteriori
+
+--- PAGINA 48 ---
+
+
+--- PAGINA 49 ---
+Arboles de decisión
+
+--- PAGINA 50 ---
+
+
+--- PAGINA 51 ---
+Selecion de atributos
+Se selecciona el mejor atributo utilizando medidas de seleccion de atributos
+Indicaremos 2 tecnicas
+● Ganancia de Informacion : es una metrica matematica para decidir que nodo
+del arbol se va expandir
+● Razon de ganacia : es una version de la ganancia de informacion que
+mejora la tecnica para evitar el sesgo (error sistematico ) que puede llevar a
+atributos con muchos valores diferentes
+
+--- PAGINA 52 ---
+Ganacia de informacion
+
+--- PAGINA 53 ---
+
+
+--- PAGINA 54 ---
+
+
+--- PAGINA 55 ---
+
+
+--- PAGINA 56 ---
+
+
+--- PAGINA 57 ---

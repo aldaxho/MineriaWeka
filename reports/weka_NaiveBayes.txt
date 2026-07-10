@@ -1,0 +1,451 @@
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                                                             Class
+Attribute                                                Desercion    Graduado    Inscrito
+                                                            (0.32)       (0.5)      (0.18)
+===========================================================================================
+id_est
+  mean                                                  196513.3487 183094.3277 189960.2089
+  std. dev.                                             107446.9946 110283.8861 107976.7482
+  weight sum                                                   1423        2212         795
+  precision                                                 85.3143     85.3143     85.3143
+
+estado_civil
+  Casado                                                      180.0       149.0        53.0
+  Divorciado                                                   43.0        34.0        17.0
+  Separado_legalmente                                           5.0         2.0         2.0
+  Soltero                                                    1187.0      2019.0       722.0
+  Union_de_hecho                                               12.0        12.0         4.0
+  Viudo                                                         2.0         2.0         3.0
+  [total]                                                    1429.0      2218.0       801.0
+
+modalidad_postulacion
+  1a_fase_contingente_especial_(Islas_Azores)                   3.0         7.0         9.0
+  1a_fase_contingente_especial_(Islas_Madeira)                  6.0        26.0         9.0
+  1a_fase_contingente_general                                 346.0      1065.0       301.0
+  2a_fase_contingente_general                                 258.0       460.0       161.0
+  3a_fase_contingente_general                                  46.0        64.0        17.0
+  Cambio_de_carrera                                           116.0       123.0        76.0
+  Cambio_de_institucion/carrera                                21.0        27.0        14.0
+  Cambio_de_institucion/carrera_(internacional)                 1.0         2.0         1.0
+  Estudiante_internacional_(licenciatura)                       6.0        16.0        11.0
+  Mayores_de_23_anos                                          437.0       230.0       122.0
+  Ordenanza_No_533-A/99_item_b2                                 2.0         1.0         1.0
+  Ordenanza_No_533-A/99_item_b3                                 2.0         1.0         1.0
+  Ordenanza_No_612/93                                           3.0         2.0         1.0
+  Ordenanza_No_854-B/99                                         4.0         8.0         1.0
+  Titulados_de_ciclo_corto                                      5.0        22.0        11.0
+  Titulados_de_otros_cursos_superiores                         86.0        48.0         8.0
+  Titulados_en_especializacion_tecnologica                     64.0        95.0        57.0
+  Transferencia                                                35.0        33.0        12.0
+  [total]                                                    1441.0      2230.0       813.0
+
+orden_postulacion
+  1                                                          1056.0      1409.0       567.0
+  2                                                           151.0       303.0        97.0
+  3                                                            77.0       174.0        61.0
+  4                                                            59.0       161.0        32.0
+  5                                                            54.0        77.0        26.0
+  6                                                            32.0        93.0        17.0
+  9                                                             1.0         1.0         2.0
+  Sin_valor                                                     1.0         2.0         1.0
+  [total]                                                    1431.0      2220.0       803.0
+
+carrera_curso
+  Administracion                                              135.0       139.0       109.0
+  Administracion_(nocturno)                                   138.0        79.0        56.0
+  Agronomia                                                    87.0        88.0        38.0
+  Diseno_de_animacion_y_multimedia                             83.0        97.0        38.0
+  Diseno_de_comunicacion                                       52.0       134.0        43.0
+  Educacion_basica                                             86.0        58.0        51.0
+  Enfermeria                                                  119.0       551.0       101.0
+  Enfermeria_veterinaria                                       91.0       173.0        76.0
+  Equinocultura                                                79.0        43.0        22.0
+  Gestion_de_publicidad_y_marketing                            96.0       126.0        49.0
+  Higiene_oral                                                 34.0        37.0        18.0
+  Ingenieria_informatica                                       93.0        15.0        65.0
+  Periodismo_y_comunicacion                                   103.0       197.0        35.0
+  Servicio_social                                              66.0       250.0        43.0
+  Servicio_social_(nocturno)                                   72.0       124.0        22.0
+  Tecnologias_de_produccion_de_biocombustibles                  9.0         2.0         4.0
+  Turismo                                                      97.0       116.0        42.0
+  [total]                                                    1440.0      2229.0       812.0
+
+asistencia_diurna_nocturna
+  Diurno                                                     1216.0      2012.0       720.0
+  Nocturno                                                    209.0       202.0        77.0
+  [total]                                                    1425.0      2214.0       797.0
+
+titulacion_previa
+  10o_ano                                                       2.0         1.0         1.0
+  10o_ano_no_concluido                                          2.0         2.0         1.0
+  11o_ano_no_concluido                                          4.0         2.0         1.0
+  12o_ano_no_concluido                                         12.0         1.0         1.0
+  Curso_de_especializacion_tecnologica                         70.0        96.0        56.0
+  Curso_tecnico_superior_profesional                            7.0        23.0         9.0
+  Doctorado                                                     2.0         1.0         1.0
+  Educacion_basica_2o_ciclo                                     4.0         4.0         2.0
+  Educacion_basica_3er_ciclo                                  105.0        46.0        14.0
+  Educacion_secundaria                                       1081.0      1945.0       700.0
+  Educacion_superior_(grado)                                   76.0        48.0         5.0
+  Educacion_superior_(grado_1er_ciclo)                         15.0        21.0         7.0
+  Educacion_superior_(licenciatura)                            17.0         7.0         2.0
+  Frecuencia_de_educacion_superior                              8.0         9.0         2.0
+  Maestria                                                      5.0         4.0         2.0
+  Maestria_(2o_ciclo)                                           3.0         5.0         1.0
+  Otro_(11o_ano)                                               27.0        14.0         7.0
+  [total]                                                    1440.0      2229.0       812.0
+
+nacionalidad
+  Aleman                                                        1.0         3.0         1.0
+  Angoleno                                                      2.0         1.0         2.0
+  Brasileno                                                    15.0        19.0         7.0
+  Caboverdiano                                                  5.0         9.0         2.0
+  Colombiano                                                    2.0         1.0         1.0
+  Cubano                                                        1.0         1.0         2.0
+  Espanol                                                       5.0         5.0         6.0
+  Guineano                                                      2.0         5.0         1.0
+  Holandes                                                      1.0         2.0         1.0
+  Ingles                                                        1.0         2.0         1.0
+  Italiano                                                      1.0         4.0         1.0
+  Lituano                                                       2.0         1.0         1.0
+  Mexicano                                                      2.0         2.0         1.0
+  Moldavo                                                       3.0         1.0         2.0
+  Mozambiqueo                                                   1.0         2.0         2.0
+  Portugues                                                  1392.0      2159.0       772.0
+  Rumano                                                        1.0         2.0         2.0
+  Ruso                                                          2.0         1.0         2.0
+  Santotomense                                                  2.0         9.0         6.0
+  Turco                                                         1.0         1.0         2.0
+  Ucraniano                                                     2.0         3.0         1.0
+  [total]                                                    1444.0      2233.0       816.0
+
+nivel_educativo_madre
+  10o_ano                                                       2.0         1.0         1.0
+  11o_ano_no_concluido                                          3.0         2.0         1.0
+  12o_ano_no_concluido                                          6.0         4.0         1.0
+  2o_ano_curso_complementario                                   2.0         2.0         1.0
+  2o_ciclo_del_curso_general                                   97.0        32.0         4.0
+  7o_ano_(antiguo)                                              3.0         2.0         1.0
+  7o_ano_de_escolaridad                                         2.0         3.0         1.0
+  8o_ano_de_escolaridad                                         3.0         2.0         1.0
+  9o_ano_no_concluido                                           3.0         2.0         1.0
+  Curso_complementario_de_bachillerato                          1.0         2.0         1.0
+  Curso_complementario_no_concluido                             2.0         3.0         1.0
+  Curso_de_comercio_general                                   272.0       508.0       177.0
+  Curso_de_contabilidad_y_administracion                      141.0       332.0        93.0
+  Curso_de_especializacion_tecnologica                          2.0         1.0         1.0
+  Curso_general_de_administracion_y_comercio                  385.0       459.0       170.0
+  Curso_tecnico_profesional                                     2.0         1.0         1.0
+  Desconocido                                                   5.0         3.0         3.0
+  Doctorado                                                     9.0         9.0         6.0
+  Educacion_basica_1er_ciclo                                    3.0         3.0         1.0
+  Educacion_basica_2o_ciclo                                     2.0         3.0         2.0
+  Educacion_basica_3er_ciclo                                    1.0         2.0         1.0
+  Educacion_secundaria_12o_ano                                302.0       567.0       205.0
+  Educacion_superior_grado                                    140.0       199.0       102.0
+  Educacion_superior_licenciatura                              21.0        41.0        24.0
+  Frecuencia_de_educacion_superior                              4.0         2.0         1.0
+  Maestria                                                      9.0        27.0        16.0
+  No_sabe_leer_ni_escribir                                      4.0         6.0         2.0
+  Otro_11o_ano                                                 23.0        18.0         4.0
+  Sabe_leer_sin_4o_ano                                          3.0         5.0         1.0
+  [total]                                                    1452.0      2241.0       824.0
+
+nivel_educativo_padre
+  10o_ano                                                       2.0         4.0         1.0
+  11o_ano_no_concluido                                          3.0         1.0         1.0
+  12o_ano_no_concluido                                          2.0         5.0         1.0
+  2o_ano_curso_complementario                                   2.0         1.0         1.0
+  2o_ciclo_del_curso_general                                    2.0         1.0         1.0
+  7o_ano_(antiguo)                                              5.0         7.0         1.0
+  7o_ano_de_escolaridad                                         2.0         2.0         1.0
+  8o_ano_de_escolaridad                                         2.0         3.0         2.0
+  9o_ano_no_concluido                                           4.0         1.0         1.0
+  Curso_complementario_de_bachillerato                          2.0         1.0         1.0
+  Curso_complementario_no_concluido                             2.0         1.0         1.0
+  Curso_de_comercio_general                                     2.0         1.0         1.0
+  Curso_de_contabilidad_y_administracion                        2.0         1.0         1.0
+  Curso_de_especializacion_tecnologica                          9.0         6.0         8.0
+  Curso_de_estudios_superiores_especializados                   2.0         1.0         2.0
+  Curso_general_de_administracion_y_comercio                    2.0         1.0         1.0
+  Curso_tecnico_profesional                                     5.0         1.0         1.0
+  Curso_tecnico_superior_profesional                            1.0         2.0         1.0
+  Desconocido                                                  82.0        29.0         4.0
+  Doctorado                                                    11.0         6.0         4.0
+  Doctorado_(3er_ciclo)                                         2.0         1.0         1.0
+  Educacion_basica_1er_ciclo                                  434.0       579.0       200.0
+  Educacion_basica_2o_ciclo                                   169.0       409.0       129.0
+  Educacion_basica_3er_ciclo                                  265.0       524.0       184.0
+  Educacion_secundaria_12o_ano                                282.0       452.0       173.0
+  Educacion_superior_grado                                     91.0       132.0        63.0
+  Educacion_superior_grado_(1er_ciclo)                          4.0         3.0         1.0
+  Educacion_superior_licenciatura                              23.0        22.0        26.0
+  Frecuencia_de_educacion_superior                              3.0         1.0         1.0
+  Maestria                                                     15.0        19.0         8.0
+  Maestria_(2o_ciclo)                                           1.0         3.0         1.0
+  No_sabe_leer_ni_escribir                                      3.0         1.0         1.0
+  Otro_11o_ano                                                 15.0        21.0         5.0
+  Sabe_leer_sin_4o_ano                                          6.0         4.0         1.0
+  [total]                                                    1457.0      2246.0       829.0
+
+ocupacion_madre
+  Agricultores_y_trabajadores_calificados_en_agricul           27.0        52.0        15.0
+  Directores_de_hoteleria_comercio_y_otros_servicios            1.0         2.0         3.0
+  Directores_de_servicios_administrativos_y_comercia            1.0         1.0         2.0
+  Docentes                                                      1.0         2.0         3.0
+  Especialistas_en_actividades_intelectuales_y_cient          103.0       140.0        79.0
+  Especialistas_en_ciencias_fisicas_matematicas                 2.0         2.0         3.0
+  Especialistas_en_finanzas_contabilidad_administrac            1.0         5.0         3.0
+  Estudiante                                                  100.0        45.0         2.0
+  Nada                                                         14.0         3.0         3.0
+  Oficiales_de_las_fuerzas_armadas                              1.0         1.0         3.0
+  Oficinistas_secretarios_y_personal_de_datos                   1.0         1.0         2.0
+  Operadores_de_maquinas_e_instalaciones                       16.0        15.0         8.0
+  Otra_situacion                                               52.0        20.0         1.0
+  Otro_personal_de_apoyo_administrativo                         1.0        16.0        12.0
+  Otro_personal_de_las_fuerzas_armadas                          1.0         2.0         1.0
+  Personal_administrativo                                     249.0       423.0       149.0
+  Profesionales_de_la_salud                                     1.0         5.0         5.0
+  Profesiones_de_las_fuerzas_armadas                            2.0         2.0         3.0
+  Representantes_del_poder_legislativo_y_ejecutivo             40.0        49.0        16.0
+  Sargentos_de_las_fuerzas_armadas                              3.0         4.0         3.0
+  Servicios_de_datos_contabilidad_estadistica_finanz            2.0         3.0         3.0
+  Servicios_personales_seguridad_y_vigilancia                 158.0       281.0        95.0
+  Tecnicos_en_tecnologias_de_informacion_y_comunicac            1.0         2.0         1.0
+  Tecnicos_intermedios_en_ciencia_e_ingenieria                  1.0         3.0         2.0
+  Tecnicos_intermedios_en_derecho_ciencias_sociales             1.0         3.0         1.0
+  Tecnicos_y_profesionales_de_nivel_intermedio                  1.0         2.0         2.0
+  Tecnicos_y_profesiones_de_nivel_intermedio                   96.0       178.0        80.0
+  Trabajadores_calificados_en_industria_construccion           81.0       146.0        49.0
+  Trabajadores_de_cuidado_personal                              2.0         4.0         8.0
+  Trabajadores_de_servicios_personales                          1.0         3.0         4.0
+  Trabajadores_no_calificados                                 492.0       825.0       265.0
+  Vendedores                                                    2.0         4.0         1.0
+  [total]                                                    1455.0      2244.0       827.0
+
+ocupacion_padre
+  Agricultores_orientados_al_mercado                            1.0         1.0         2.0
+  Agricultores_y_trabajadores_calificados_en_agricul           70.0       126.0        49.0
+  Asistentes_de_preparacion_de_comidas                          2.0         2.0         1.0
+  Conductores_de_vehiculos_y_operadores_de_equipos_m            1.0         2.0         3.0
+  Directores_de_hoteleria_comercio_y_otros_servicios            1.0         2.0         1.0
+  Directores_de_servicios_administrativos_y_comercia            2.0         1.0         2.0
+  Docentes                                                      1.0         2.0         3.0
+  Especialistas_en_actividades_intelectuales_y_cient           71.0        79.0        51.0
+  Especialistas_en_ciencias_fisicas_matematicas                 1.0         1.0         2.0
+  Especialistas_en_finanzas_contabilidad_administrac            1.0         2.0         1.0
+  Estudiante                                                   83.0        44.0         4.0
+  Ganaderos_pescadores_cazadores                                1.0         3.0         4.0
+  Nada                                                         14.0         5.0         3.0
+  Oficiales_de_las_fuerzas_armadas                              1.0         2.0         1.0
+  Oficinistas_secretarios_y_personal_de_datos                   1.0         2.0         1.0
+  Operadores_de_maquinas_e_instalaciones                       95.0       170.0        56.0
+  Operadores_de_plantas_fijas_y_maquinas                        1.0         3.0         2.0
+  Otra_situacion                                               47.0        20.0         1.0
+  Otro_personal_de_apoyo_administrativo                         1.0         6.0         4.0
+  Otro_personal_de_las_fuerzas_armadas                          2.0         3.0         2.0
+  Personal_administrativo                                     140.0       174.0        75.0
+  Personal_de_proteccion_y_seguridad                            1.0         2.0         1.0
+  Profesionales_de_la_salud                                     1.0         2.0         2.0
+  Profesiones_de_las_fuerzas_armadas                           86.0       128.0        55.0
+  Representantes_del_poder_legislativo_y_ejecutivo             49.0        64.0        24.0
+  Sargentos_de_las_fuerzas_armadas                              1.0         2.0         2.0
+  Servicios_de_datos_contabilidad_estadistica_finanz            1.0         2.0         1.0
+  Servicios_personales_seguridad_y_vigilancia                 150.0       262.0       109.0
+  Tecnicos_en_tecnologias_de_informacion_y_comunicac            1.0         3.0         2.0
+  Tecnicos_intermedios_en_ciencia_e_ingenieria                  1.0         2.0         1.0
+  Tecnicos_intermedios_en_derecho_ciencias_sociales             1.0         1.0         2.0
+  Tecnicos_y_profesionales_de_nivel_intermedio                  1.0         1.0         2.0
+  Tecnicos_y_profesiones_de_nivel_intermedio                  115.0       208.0        64.0
+  Trabajadores_calificados_en_construccion                      1.0         4.0         6.0
+  Trabajadores_calificados_en_electricidad_y_electro            1.0         2.0         1.0
+  Trabajadores_calificados_en_industria_construccion          185.0       373.0       112.0
+  Trabajadores_calificados_en_metalurgia                        1.0         2.0         2.0
+  Trabajadores_de_cuidado_personal                              1.0         2.0         1.0
+  Trabajadores_de_ensamblaje                                    1.0         2.0         2.0
+  Trabajadores_de_servicios_personales                          1.0         3.0         1.0
+  Trabajadores_en_procesamiento_de_alimentos_madera_            1.0         3.0         3.0
+  Trabajadores_no_calificados                                 325.0       526.0       164.0
+  Trabajadores_no_calificados_en_agricultura                    1.0         5.0         3.0
+  Trabajadores_no_calificados_en_industria_extractiv            3.0         6.0         9.0
+  Vendedores                                                    2.0         1.0         3.0
+  Vendedores_ambulantes_(excepto_alimentos)                     1.0         2.0         1.0
+  [total]                                                    1469.0      2258.0       841.0
+
+desplazado
+  No                                                          755.0       886.0       363.0
+  Si                                                          670.0      1328.0       434.0
+  [total]                                                    1425.0      2214.0       797.0
+
+necesidades_educativas_especiales
+  No                                                         1407.0      2189.0       785.0
+  Si                                                           18.0        25.0        12.0
+  [total]                                                    1425.0      2214.0       797.0
+
+deudor
+  No                                                         1112.0      2112.0       706.0
+  Si                                                          313.0       102.0        91.0
+  [total]                                                    1425.0      2214.0       797.0
+
+matricula_pagos_al_dia
+  No                                                          459.0        30.0        43.0
+  Si                                                          966.0      2184.0       754.0
+  [total]                                                    1425.0      2214.0       797.0
+
+genero
+  Femenino                                                    723.0      1665.0       489.0
+  Masculino                                                   702.0       549.0       308.0
+  [total]                                                    1425.0      2214.0       797.0
+
+edad_aprox
+  mean                                                      26.2526     21.9899     22.5615
+  std. dev.                                                  8.6759      6.6417      6.2748
+  weight sum                                                   1423        2212         795
+  precision                                                  1.1718      1.1718      1.1718
+
+becario
+  No                                                         1290.0      1377.0       666.0
+  Si                                                          135.0       837.0       131.0
+  [total]                                                    1425.0      2214.0       797.0
+
+estudiante_internacional
+  No                                                         1392.0      2159.0       772.0
+  Si                                                           33.0        55.0        25.0
+  [total]                                                    1425.0      2214.0       797.0
+
+asignaturas_1er_semestre_convalidadas
+  mean                                                       0.6086      0.8463      0.5069
+  std. dev.                                                  2.1026      2.6839      1.7137
+  weight sum                                                   1423        2212         795
+  precision                                                       1           1           1
+
+asignaturas_1er_semestre_inscritas
+  mean                                                       5.7098      6.6266      5.8526
+  std. dev.                                                  2.3544      2.7052      2.0198
+  weight sum                                                   1423        2212         795
+  precision                                                  1.1818      1.1818      1.1818
+
+evaluaciones_1er_semestre
+  mean                                                       7.8454      8.3463      9.4445
+  std. dev.                                                  4.9317      3.7973      3.4505
+  weight sum                                                   1423        2212         795
+  precision                                                  1.3235      1.3235      1.3235
+
+asignaturas_1er_semestre_aprobadas
+  mean                                                       2.5613       6.149      4.2486
+  std. dev.                                                  2.8088      2.6164      2.2257
+  weight sum                                                   1423        2212         795
+  precision                                                  1.1818      1.1818      1.1818
+
+nota_promedio_1er_semestre
+  mean                                                       7.1633     12.2867     10.9494
+  std. dev.                                                  5.9461      2.6294      3.6116
+  weight sum                                                   1423        2212         795
+  precision                                                     1.8         1.8         1.8
+
+asignaturas_1er_semestre_sin_evaluacion
+  mean                                                       0.2007      0.0971      0.1917
+  std. dev.                                                  0.8011      0.6073      0.7693
+  weight sum                                                   1423        2212         795
+  precision                                                     1.2         1.2         1.2
+
+asignaturas_2do_semestre_convalidadas
+  mean                                                       0.4621        0.68      0.3744
+  std. dev.                                                  1.6929      2.2146      1.3714
+  weight sum                                                   1423        2212         795
+  precision                                                  1.0556      1.0556      1.0556
+
+asignaturas_2do_semestre_inscritas
+  mean                                                       5.6625      6.3655      5.8165
+  std. dev.                                                  2.0326      2.2956      1.7381
+  weight sum                                                   1423        2212         795
+  precision                                                  1.0952      1.0952      1.0952
+
+evaluaciones_2do_semestre
+  mean                                                       7.1259      8.0669      9.4813
+  std. dev.                                                  4.8705      3.3385      3.6466
+  weight sum                                                   1423        2212         795
+  precision                                                  1.1379      1.1379      1.1379
+
+asignaturas_2do_semestre_aprobadas
+  mean                                                        2.032      6.4524      4.2622
+  std. dev.                                                  2.6654       2.247      2.2675
+  weight sum                                                   1423        2212         795
+  precision                                                  1.0526      1.0526      1.0526
+
+nota_promedio_2do_semestre
+  mean                                                       5.8271     12.2278     10.9031
+  std. dev.                                                  6.0293       2.628      3.4857
+  weight sum                                                   1423        2212         795
+  precision                                                       2           2           2
+
+asignaturas_2do_semestre_sin_evaluacion
+  mean                                                       0.2539      0.0928       0.208
+  std. dev.                                                  1.0056      0.5565      0.8034
+  weight sum                                                   1423        2212         795
+  precision                                                  1.3333      1.3333      1.3333
+
+tasa_desempleo_decimal
+  mean                                                      11.1061     11.1656      10.759
+  std. dev.                                                  2.8631       2.703      2.7509
+  weight sum                                                   1423        2212         795
+  precision                                                   1.125       1.125       1.125
+
+tasa_inflacion
+  mean                                                       0.9761      0.8883      0.9233
+  std. dev.                                                  1.0474      1.0389      1.0108
+  weight sum                                                   1423        2212         795
+  precision                                                       1           1           1
+
+producto_interno_bruto
+  mean                                                       -0.205      0.0011     -0.0763
+  std. dev.                                                  2.0953      2.1194      2.1905
+  weight sum                                                   1423        2212         795
+  precision                                                  1.1667      1.1667      1.1667
+
+
+
+Time taken to build model: 0.14 seconds
+
+Time taken to perform cross-validation: 0.21 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances        3100               69.9774 %
+Incorrectly Classified Instances      1330               30.0226 %
+Kappa statistic                          0.5155
+Mean absolute error                      0.2203
+Root mean squared error                  0.4051
+Relative absolute error                 53.7085 %
+Root relative squared error             89.449  %
+Total Number of Instances             4430     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,644    0,089    0,774      0,644    0,703      0,586    0,857     0,740     Desercion
+                 0,803    0,216    0,787      0,803    0,795      0,587    0,842     0,785     Graduado
+                 0,511    0,160    0,411      0,511    0,455      0,323    0,740     0,409     Inscrito
+Weighted Avg.    0,700    0,165    0,715      0,700    0,705      0,539    0,828     0,703     
+
+
+=== Confusion Matrix ===
+
+    a    b    c   <-- classified as
+  917  205  301 |    a = Desercion
+  154 1777  281 |    b = Graduado
+  114  275  406 |    c = Inscrito
+
+
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @22a71081
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @22a71081
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @22a71081
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.

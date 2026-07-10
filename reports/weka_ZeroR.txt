@@ -1,0 +1,45 @@
+
+=== Classifier model (full training set) ===
+
+ZeroR predicts class value: Graduado
+
+Time taken to build model: 0.1 seconds
+
+Time taken to perform cross-validation: 0.12 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances        2212               49.9323 %
+Incorrectly Classified Instances      2218               50.0677 %
+Kappa statistic                          0     
+Mean absolute error                      0.4102
+Root mean squared error                  0.4529
+Relative absolute error                100      %
+Root relative squared error            100      %
+Total Number of Instances             4430     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,000    0,000    ?          0,000    ?          ?        0,499     0,321     Desercion
+                 1,000    1,000    0,499      1,000    0,666      ?        0,499     0,499     Graduado
+                 0,000    0,000    ?          0,000    ?          ?        0,498     0,179     Inscrito
+Weighted Avg.    0,499    0,499    ?          0,499    ?          ?        0,499     0,384     
+
+
+=== Confusion Matrix ===
+
+    a    b    c   <-- classified as
+    0 1423    0 |    a = Desercion
+    0 2212    0 |    b = Graduado
+    0  795    0 |    c = Inscrito
+
+
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @42f30e0a
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @42f30e0a
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @42f30e0a
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.

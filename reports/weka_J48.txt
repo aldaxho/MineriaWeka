@@ -1,0 +1,1003 @@
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+asignaturas_2do_semestre_aprobadas <= 3
+|   asignaturas_1er_semestre_inscritas <= 0
+|   |   matricula_pagos_al_dia = No
+|   |   |   tasa_inflacion <= 2: Desercion (22.0/2.0)
+|   |   |   tasa_inflacion > 2: Graduado (3.0/1.0)
+|   |   matricula_pagos_al_dia = Si
+|   |   |   titulacion_previa = 10o_ano: Graduado (0.0)
+|   |   |   titulacion_previa = 10o_ano_no_concluido: Graduado (0.0)
+|   |   |   titulacion_previa = 11o_ano_no_concluido: Graduado (0.0)
+|   |   |   titulacion_previa = 12o_ano_no_concluido: Graduado (0.0)
+|   |   |   titulacion_previa = Curso_de_especializacion_tecnologica
+|   |   |   |   id_est <= 216579: Graduado (3.0)
+|   |   |   |   id_est > 216579: Desercion (3.0/1.0)
+|   |   |   titulacion_previa = Curso_tecnico_superior_profesional: Graduado (0.0)
+|   |   |   titulacion_previa = Doctorado: Graduado (0.0)
+|   |   |   titulacion_previa = Educacion_basica_2o_ciclo: Graduado (0.0)
+|   |   |   titulacion_previa = Educacion_basica_3er_ciclo: Desercion (2.0)
+|   |   |   titulacion_previa = Educacion_secundaria
+|   |   |   |   becario = No
+|   |   |   |   |   nivel_educativo_madre = 10o_ano: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = 11o_ano_no_concluido: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = 12o_ano_no_concluido: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = 2o_ano_curso_complementario: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = 2o_ciclo_del_curso_general: Desercion (1.0)
+|   |   |   |   |   nivel_educativo_madre = 7o_ano_(antiguo): Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = 7o_ano_de_escolaridad: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = 8o_ano_de_escolaridad: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = 9o_ano_no_concluido: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Curso_complementario_de_bachillerato: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Curso_complementario_no_concluido: Graduado (1.0)
+|   |   |   |   |   nivel_educativo_madre = Curso_de_comercio_general
+|   |   |   |   |   |   tasa_desempleo_decimal <= 9: Graduado (7.0/1.0)
+|   |   |   |   |   |   tasa_desempleo_decimal > 9
+|   |   |   |   |   |   |   desplazado = No: Inscrito (2.0)
+|   |   |   |   |   |   |   desplazado = Si: Desercion (8.0/3.0)
+|   |   |   |   |   nivel_educativo_madre = Curso_de_contabilidad_y_administracion
+|   |   |   |   |   |   tasa_desempleo_decimal <= 8: Graduado (2.0/1.0)
+|   |   |   |   |   |   tasa_desempleo_decimal > 8: Desercion (5.0)
+|   |   |   |   |   nivel_educativo_madre = Curso_de_especializacion_tecnologica: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Curso_general_de_administracion_y_comercio
+|   |   |   |   |   |   nivel_educativo_padre = 10o_ano: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 11o_ano_no_concluido: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 12o_ano_no_concluido: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 2o_ano_curso_complementario: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 2o_ciclo_del_curso_general: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 7o_ano_(antiguo): Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 7o_ano_de_escolaridad: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 8o_ano_de_escolaridad: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = 9o_ano_no_concluido: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_complementario_de_bachillerato: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_complementario_no_concluido: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_de_comercio_general: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_de_contabilidad_y_administracion: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_de_especializacion_tecnologica: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_de_estudios_superiores_especializados: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_general_de_administracion_y_comercio: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_tecnico_profesional: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Curso_tecnico_superior_profesional: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Desconocido: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Doctorado: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Doctorado_(3er_ciclo): Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_1er_ciclo
+|   |   |   |   |   |   |   edad_aprox <= 18.44: Graduado (4.0)
+|   |   |   |   |   |   |   edad_aprox > 18.44
+|   |   |   |   |   |   |   |   edad_aprox <= 21.5: Desercion (6.0)
+|   |   |   |   |   |   |   |   edad_aprox > 21.5: Graduado (3.0/1.0)
+|   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_2o_ciclo: Desercion (3.0)
+|   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_3er_ciclo: Desercion (1.0)
+|   |   |   |   |   |   nivel_educativo_padre = Educacion_secundaria_12o_ano: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_grado: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_grado_(1er_ciclo): Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_licenciatura: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Frecuencia_de_educacion_superior: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Maestria: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Maestria_(2o_ciclo): Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = No_sabe_leer_ni_escribir: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Otro_11o_ano: Desercion (0.0)
+|   |   |   |   |   |   nivel_educativo_padre = Sabe_leer_sin_4o_ano: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Curso_tecnico_profesional: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Desconocido: Desercion (1.0)
+|   |   |   |   |   nivel_educativo_madre = Doctorado: Graduado (1.0)
+|   |   |   |   |   nivel_educativo_madre = Educacion_basica_1er_ciclo: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Educacion_basica_2o_ciclo: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Educacion_basica_3er_ciclo: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Educacion_secundaria_12o_ano
+|   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Azores): Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Madeira): Graduado (1.0)
+|   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_general: Graduado (19.0/8.0)
+|   |   |   |   |   |   modalidad_postulacion = 2a_fase_contingente_general
+|   |   |   |   |   |   |   genero = Femenino: Inscrito (3.0)
+|   |   |   |   |   |   |   genero = Masculino: Desercion (2.0)
+|   |   |   |   |   |   modalidad_postulacion = 3a_fase_contingente_general: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Cambio_de_carrera: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera_(internacional): Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Estudiante_internacional_(licenciatura): Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Mayores_de_23_anos: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b2: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b3: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_612/93: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_854-B/99: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Titulados_de_ciclo_corto: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Titulados_de_otros_cursos_superiores: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Titulados_en_especializacion_tecnologica: Graduado (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Transferencia: Desercion (1.0)
+|   |   |   |   |   nivel_educativo_madre = Educacion_superior_grado
+|   |   |   |   |   |   ocupacion_madre = Agricultores_y_trabajadores_calificados_en_agricul: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Directores_de_hoteleria_comercio_y_otros_servicios: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Directores_de_servicios_administrativos_y_comercia: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Docentes: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Especialistas_en_actividades_intelectuales_y_cient
+|   |   |   |   |   |   |   orden_postulacion = 1: Desercion (14.0/7.0)
+|   |   |   |   |   |   |   orden_postulacion = 2: Graduado (3.0/1.0)
+|   |   |   |   |   |   |   orden_postulacion = 3: Inscrito (1.0)
+|   |   |   |   |   |   |   orden_postulacion = 4: Desercion (1.0)
+|   |   |   |   |   |   |   orden_postulacion = 5: Desercion (0.0)
+|   |   |   |   |   |   |   orden_postulacion = 6: Desercion (0.0)
+|   |   |   |   |   |   |   orden_postulacion = 9: Desercion (0.0)
+|   |   |   |   |   |   |   orden_postulacion = Sin_valor: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Especialistas_en_ciencias_fisicas_matematicas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Especialistas_en_finanzas_contabilidad_administrac: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Estudiante: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Nada: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Oficiales_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Oficinistas_secretarios_y_personal_de_datos: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Operadores_de_maquinas_e_instalaciones: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Otra_situacion: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Otro_personal_de_apoyo_administrativo: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Otro_personal_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Personal_administrativo: Desercion (2.0/1.0)
+|   |   |   |   |   |   ocupacion_madre = Profesionales_de_la_salud: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Profesiones_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Representantes_del_poder_legislativo_y_ejecutivo: Inscrito (3.0)
+|   |   |   |   |   |   ocupacion_madre = Sargentos_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Servicios_de_datos_contabilidad_estadistica_finanz: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Servicios_personales_seguridad_y_vigilancia: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_en_tecnologias_de_informacion_y_comunicac: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_ciencia_e_ingenieria: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_derecho_ciencias_sociales: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesionales_de_nivel_intermedio: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesiones_de_nivel_intermedio: Graduado (2.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_calificados_en_industria_construccion: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_de_cuidado_personal: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_de_servicios_personales: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_no_calificados: Desercion (2.0)
+|   |   |   |   |   |   ocupacion_madre = Vendedores: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Educacion_superior_licenciatura: Inscrito (3.0/1.0)
+|   |   |   |   |   nivel_educativo_madre = Frecuencia_de_educacion_superior: Desercion (0.0)
+|   |   |   |   |   nivel_educativo_madre = Maestria: Graduado (1.0)
+|   |   |   |   |   nivel_educativo_madre = No_sabe_leer_ni_escribir: Graduado (1.0)
+|   |   |   |   |   nivel_educativo_madre = Otro_11o_ano: Graduado (3.0/1.0)
+|   |   |   |   |   nivel_educativo_madre = Sabe_leer_sin_4o_ano: Desercion (0.0)
+|   |   |   |   becario = Si: Graduado (37.0/11.0)
+|   |   |   titulacion_previa = Educacion_superior_(grado): Desercion (1.0)
+|   |   |   titulacion_previa = Educacion_superior_(grado_1er_ciclo): Graduado (0.0)
+|   |   |   titulacion_previa = Educacion_superior_(licenciatura): Desercion (1.0)
+|   |   |   titulacion_previa = Frecuencia_de_educacion_superior: Graduado (0.0)
+|   |   |   titulacion_previa = Maestria: Graduado (0.0)
+|   |   |   titulacion_previa = Maestria_(2o_ciclo): Graduado (0.0)
+|   |   |   titulacion_previa = Otro_(11o_ano): Graduado (1.0)
+|   asignaturas_1er_semestre_inscritas > 0
+|   |   asignaturas_2do_semestre_aprobadas <= 1: Desercion (805.0/68.0)
+|   |   asignaturas_2do_semestre_aprobadas > 1
+|   |   |   matricula_pagos_al_dia = No: Desercion (89.0/7.0)
+|   |   |   matricula_pagos_al_dia = Si
+|   |   |   |   asignaturas_1er_semestre_aprobadas <= 5
+|   |   |   |   |   titulacion_previa = 10o_ano: Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = 10o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = 11o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = 12o_ano_no_concluido: Desercion (1.0)
+|   |   |   |   |   titulacion_previa = Curso_de_especializacion_tecnologica
+|   |   |   |   |   |   edad_aprox <= 23.3
+|   |   |   |   |   |   |   genero = Femenino: Inscrito (6.0)
+|   |   |   |   |   |   |   genero = Masculino
+|   |   |   |   |   |   |   |   carrera_curso = Administracion: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Administracion_(nocturno): Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Agronomia
+|   |   |   |   |   |   |   |   |   id_est <= 158210: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   id_est > 158210: Inscrito (4.0)
+|   |   |   |   |   |   |   |   carrera_curso = Diseno_de_animacion_y_multimedia: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Diseno_de_comunicacion: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Educacion_basica: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Enfermeria: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Enfermeria_veterinaria: Desercion (2.0)
+|   |   |   |   |   |   |   |   carrera_curso = Equinocultura
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 4: Desercion (3.0)
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 4: Inscrito (2.0)
+|   |   |   |   |   |   |   |   carrera_curso = Gestion_de_publicidad_y_marketing: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Higiene_oral: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Ingenieria_informatica: Inscrito (4.0)
+|   |   |   |   |   |   |   |   carrera_curso = Periodismo_y_comunicacion: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Servicio_social: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Servicio_social_(nocturno): Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Tecnologias_de_produccion_de_biocombustibles: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Turismo: Inscrito (1.0)
+|   |   |   |   |   |   edad_aprox > 23.3: Desercion (4.0)
+|   |   |   |   |   titulacion_previa = Curso_tecnico_superior_profesional: Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = Doctorado: Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = Educacion_basica_2o_ciclo: Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = Educacion_basica_3er_ciclo
+|   |   |   |   |   |   ocupacion_madre = Agricultores_y_trabajadores_calificados_en_agricul: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Directores_de_hoteleria_comercio_y_otros_servicios: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Directores_de_servicios_administrativos_y_comercia: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Docentes: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Especialistas_en_actividades_intelectuales_y_cient: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Especialistas_en_ciencias_fisicas_matematicas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Especialistas_en_finanzas_contabilidad_administrac: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Estudiante: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Nada: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Oficiales_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Oficinistas_secretarios_y_personal_de_datos: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Operadores_de_maquinas_e_instalaciones: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Otra_situacion: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Otro_personal_de_apoyo_administrativo: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Otro_personal_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Personal_administrativo: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Profesionales_de_la_salud: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Profesiones_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Representantes_del_poder_legislativo_y_ejecutivo: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Sargentos_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Servicios_de_datos_contabilidad_estadistica_finanz: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Servicios_personales_seguridad_y_vigilancia: Inscrito (2.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_en_tecnologias_de_informacion_y_comunicac: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_ciencia_e_ingenieria: Inscrito (1.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_derecho_ciencias_sociales: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesionales_de_nivel_intermedio: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesiones_de_nivel_intermedio: Desercion (1.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_calificados_en_industria_construccion: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_de_cuidado_personal: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_de_servicios_personales: Desercion (0.0)
+|   |   |   |   |   |   ocupacion_madre = Trabajadores_no_calificados: Desercion (5.0/1.0)
+|   |   |   |   |   |   ocupacion_madre = Vendedores: Desercion (0.0)
+|   |   |   |   |   titulacion_previa = Educacion_secundaria
+|   |   |   |   |   |   becario = No
+|   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Azores): Inscrito (3.0)
+|   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Madeira): Desercion (2.0/1.0)
+|   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_general
+|   |   |   |   |   |   |   |   tasa_desempleo_decimal <= 7: Inscrito (26.0/2.0)
+|   |   |   |   |   |   |   |   tasa_desempleo_decimal > 7
+|   |   |   |   |   |   |   |   |   orden_postulacion = 1
+|   |   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_sin_evaluacion <= 0
+|   |   |   |   |   |   |   |   |   |   |   desplazado = No: Inscrito (14.0/2.0)
+|   |   |   |   |   |   |   |   |   |   |   desplazado = Si
+|   |   |   |   |   |   |   |   |   |   |   |   edad_aprox <= 18.44: Desercion (7.0)
+|   |   |   |   |   |   |   |   |   |   |   |   edad_aprox > 18.44
+|   |   |   |   |   |   |   |   |   |   |   |   |   id_est <= 305665: Inscrito (12.0/3.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   id_est > 305665: Desercion (7.0/2.0)
+|   |   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_sin_evaluacion > 0: Desercion (2.0/1.0)
+|   |   |   |   |   |   |   |   |   orden_postulacion = 2
+|   |   |   |   |   |   |   |   |   |   genero = Femenino: Graduado (3.0/1.0)
+|   |   |   |   |   |   |   |   |   |   genero = Masculino: Inscrito (7.0/1.0)
+|   |   |   |   |   |   |   |   |   orden_postulacion = 3
+|   |   |   |   |   |   |   |   |   |   tasa_desempleo_decimal <= 10: Inscrito (5.0/1.0)
+|   |   |   |   |   |   |   |   |   |   tasa_desempleo_decimal > 10: Desercion (2.0/1.0)
+|   |   |   |   |   |   |   |   |   orden_postulacion = 4
+|   |   |   |   |   |   |   |   |   |   id_est <= 195075: Inscrito (2.0)
+|   |   |   |   |   |   |   |   |   |   id_est > 195075: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   orden_postulacion = 5: Desercion (3.0/1.0)
+|   |   |   |   |   |   |   |   |   orden_postulacion = 6: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   orden_postulacion = 9: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   orden_postulacion = Sin_valor: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = 2a_fase_contingente_general
+|   |   |   |   |   |   |   |   carrera_curso = Administracion: Inscrito (14.0/5.0)
+|   |   |   |   |   |   |   |   carrera_curso = Administracion_(nocturno): Inscrito (2.0)
+|   |   |   |   |   |   |   |   carrera_curso = Agronomia: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Diseno_de_animacion_y_multimedia: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Diseno_de_comunicacion: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Educacion_basica
+|   |   |   |   |   |   |   |   |   deudor = No: Desercion (6.0)
+|   |   |   |   |   |   |   |   |   deudor = Si: Inscrito (2.0)
+|   |   |   |   |   |   |   |   carrera_curso = Enfermeria: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Enfermeria_veterinaria
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Agricultores_y_trabajadores_calificados_en_agricul: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_hoteleria_comercio_y_otros_servicios: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_servicios_administrativos_y_comercia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Docentes: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_actividades_intelectuales_y_cient: Inscrito (2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_ciencias_fisicas_matematicas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_finanzas_contabilidad_administrac: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Estudiante: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Nada: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Oficiales_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Oficinistas_secretarios_y_personal_de_datos: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Operadores_de_maquinas_e_instalaciones: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otra_situacion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_apoyo_administrativo: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Personal_administrativo: Graduado (3.0/1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Profesionales_de_la_salud: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Profesiones_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Representantes_del_poder_legislativo_y_ejecutivo: Desercion (1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Sargentos_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_de_datos_contabilidad_estadistica_finanz: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_personales_seguridad_y_vigilancia: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_en_tecnologias_de_informacion_y_comunicac: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_ciencia_e_ingenieria: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_derecho_ciencias_sociales: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesionales_de_nivel_intermedio: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesiones_de_nivel_intermedio: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_calificados_en_industria_construccion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_cuidado_personal: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_servicios_personales: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_no_calificados: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Vendedores: Graduado (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Equinocultura: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Gestion_de_publicidad_y_marketing: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Higiene_oral: Desercion (1.0)
+|   |   |   |   |   |   |   |   carrera_curso = Ingenieria_informatica
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 3: Desercion (7.0/1.0)
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 3: Inscrito (7.0/1.0)
+|   |   |   |   |   |   |   |   carrera_curso = Periodismo_y_comunicacion: Desercion (2.0)
+|   |   |   |   |   |   |   |   carrera_curso = Servicio_social: Inscrito (3.0)
+|   |   |   |   |   |   |   |   carrera_curso = Servicio_social_(nocturno): Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Tecnologias_de_produccion_de_biocombustibles: Inscrito (0.0)
+|   |   |   |   |   |   |   |   carrera_curso = Turismo
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Agricultores_y_trabajadores_calificados_en_agricul: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_hoteleria_comercio_y_otros_servicios: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_servicios_administrativos_y_comercia: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Docentes: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_actividades_intelectuales_y_cient: Desercion (1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_ciencias_fisicas_matematicas: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_finanzas_contabilidad_administrac: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Estudiante: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Nada: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Oficiales_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Oficinistas_secretarios_y_personal_de_datos: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Operadores_de_maquinas_e_instalaciones: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otra_situacion: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_apoyo_administrativo: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Personal_administrativo: Inscrito (6.0/1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Profesionales_de_la_salud: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Profesiones_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Representantes_del_poder_legislativo_y_ejecutivo: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Sargentos_de_las_fuerzas_armadas: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_de_datos_contabilidad_estadistica_finanz: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_personales_seguridad_y_vigilancia: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_en_tecnologias_de_informacion_y_comunicac: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_ciencia_e_ingenieria: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_derecho_ciencias_sociales: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesionales_de_nivel_intermedio: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesiones_de_nivel_intermedio: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_calificados_en_industria_construccion: Inscrito (1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_cuidado_personal: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_servicios_personales: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_no_calificados: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Vendedores: Desercion (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = 3a_fase_contingente_general
+|   |   |   |   |   |   |   |   genero = Femenino: Inscrito (4.0)
+|   |   |   |   |   |   |   |   genero = Masculino: Desercion (7.0/2.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_carrera
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 10o_ano: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 11o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 12o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 2o_ano_curso_complementario: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 2o_ciclo_del_curso_general: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 7o_ano_(antiguo): Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 7o_ano_de_escolaridad: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 8o_ano_de_escolaridad: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = 9o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_complementario_de_bachillerato: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_complementario_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_comercio_general: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_contabilidad_y_administracion: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_especializacion_tecnologica: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_estudios_superiores_especializados: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_general_de_administracion_y_comercio: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_tecnico_profesional: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_tecnico_superior_profesional: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Desconocido: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Doctorado: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Doctorado_(3er_ciclo): Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_1er_ciclo: Desercion (10.0/2.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_2o_ciclo: Inscrito (3.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_3er_ciclo: Inscrito (3.0/1.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_secundaria_12o_ano: Inscrito (5.0/1.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_grado: Inscrito (4.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_grado_(1er_ciclo): Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_licenciatura: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Frecuencia_de_educacion_superior: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Maestria: Desercion (1.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Maestria_(2o_ciclo): Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = No_sabe_leer_ni_escribir: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Otro_11o_ano: Inscrito (0.0)
+|   |   |   |   |   |   |   |   nivel_educativo_padre = Sabe_leer_sin_4o_ano: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera: Inscrito (4.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera_(internacional): Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Estudiante_internacional_(licenciatura): Inscrito (4.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Mayores_de_23_anos
+|   |   |   |   |   |   |   |   orden_postulacion = 1: Desercion (48.0/13.0)
+|   |   |   |   |   |   |   |   orden_postulacion = 2: Graduado (2.0/1.0)
+|   |   |   |   |   |   |   |   orden_postulacion = 3: Desercion (0.0)
+|   |   |   |   |   |   |   |   orden_postulacion = 4: Desercion (0.0)
+|   |   |   |   |   |   |   |   orden_postulacion = 5: Desercion (0.0)
+|   |   |   |   |   |   |   |   orden_postulacion = 6: Desercion (0.0)
+|   |   |   |   |   |   |   |   orden_postulacion = 9: Desercion (0.0)
+|   |   |   |   |   |   |   |   orden_postulacion = Sin_valor: Desercion (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b2: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b3: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_612/93: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_854-B/99: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_ciclo_corto: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_otros_cursos_superiores: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Titulados_en_especializacion_tecnologica: Inscrito (0.0)
+|   |   |   |   |   |   |   modalidad_postulacion = Transferencia
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_inscritas <= 5: Inscrito (4.0)
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_inscritas > 5: Desercion (7.0)
+|   |   |   |   |   |   becario = Si
+|   |   |   |   |   |   |   deudor = No
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_sin_evaluacion <= 0
+|   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas <= 2
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Azores): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Madeira): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_general: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 2a_fase_contingente_general: Desercion (4.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 3a_fase_contingente_general: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_carrera: Inscrito (2.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera_(internacional): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Estudiante_internacional_(licenciatura): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Mayores_de_23_anos: Inscrito (1.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b2: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b3: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_612/93: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_854-B/99: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_ciclo_corto: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_otros_cursos_superiores: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_en_especializacion_tecnologica: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Transferencia: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas > 2
+|   |   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre <= 13
+|   |   |   |   |   |   |   |   |   |   |   tasa_inflacion <= 0: Graduado (11.0/5.0)
+|   |   |   |   |   |   |   |   |   |   |   tasa_inflacion > 0: Inscrito (9.0/3.0)
+|   |   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre > 13: Desercion (3.0)
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_sin_evaluacion > 0: Graduado (2.0)
+|   |   |   |   |   |   |   deudor = Si: Inscrito (4.0)
+|   |   |   |   |   titulacion_previa = Educacion_superior_(grado): Desercion (4.0)
+|   |   |   |   |   titulacion_previa = Educacion_superior_(grado_1er_ciclo): Inscrito (1.0)
+|   |   |   |   |   titulacion_previa = Educacion_superior_(licenciatura): Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = Frecuencia_de_educacion_superior: Desercion (3.0)
+|   |   |   |   |   titulacion_previa = Maestria: Inscrito (1.0)
+|   |   |   |   |   titulacion_previa = Maestria_(2o_ciclo): Inscrito (0.0)
+|   |   |   |   |   titulacion_previa = Otro_(11o_ano): Inscrito (1.0)
+|   |   |   |   asignaturas_1er_semestre_aprobadas > 5
+|   |   |   |   |   edad_aprox <= 20.34
+|   |   |   |   |   |   edad_aprox <= 19.32: Graduado (12.0/2.0)
+|   |   |   |   |   |   edad_aprox > 19.32: Inscrito (7.0)
+|   |   |   |   |   edad_aprox > 20.34
+|   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Azores): Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Madeira): Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_general: Desercion (2.0/1.0)
+|   |   |   |   |   |   modalidad_postulacion = 2a_fase_contingente_general
+|   |   |   |   |   |   |   edad_aprox <= 21.5: Inscrito (2.0)
+|   |   |   |   |   |   |   edad_aprox > 21.5: Desercion (2.0)
+|   |   |   |   |   |   modalidad_postulacion = 3a_fase_contingente_general: Desercion (1.0)
+|   |   |   |   |   |   modalidad_postulacion = Cambio_de_carrera: Desercion (4.0)
+|   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera: Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera_(internacional): Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Estudiante_internacional_(licenciatura): Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Mayores_de_23_anos: Graduado (6.0/1.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b2: Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b3: Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_612/93: Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_854-B/99: Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Titulados_de_ciclo_corto: Desercion (0.0)
+|   |   |   |   |   |   modalidad_postulacion = Titulados_de_otros_cursos_superiores: Graduado (1.0)
+|   |   |   |   |   |   modalidad_postulacion = Titulados_en_especializacion_tecnologica
+|   |   |   |   |   |   |   nota_promedio_1er_semestre <= 12: Desercion (3.0)
+|   |   |   |   |   |   |   nota_promedio_1er_semestre > 12: Graduado (2.0)
+|   |   |   |   |   |   modalidad_postulacion = Transferencia: Desercion (0.0)
+asignaturas_2do_semestre_aprobadas > 3
+|   matricula_pagos_al_dia = No
+|   |   producto_interno_bruto <= 1
+|   |   |   asignaturas_2do_semestre_aprobadas <= 5
+|   |   |   |   becario = No: Desercion (62.0/6.0)
+|   |   |   |   becario = Si
+|   |   |   |   |   tasa_desempleo_decimal <= 11: Graduado (3.0)
+|   |   |   |   |   tasa_desempleo_decimal > 11: Desercion (3.0)
+|   |   |   asignaturas_2do_semestre_aprobadas > 5
+|   |   |   |   asignaturas_2do_semestre_inscritas <= 6: Graduado (14.0/3.0)
+|   |   |   |   asignaturas_2do_semestre_inscritas > 6: Desercion (17.0/1.0)
+|   |   producto_interno_bruto > 1
+|   |   |   nacionalidad = Aleman: Inscrito (0.0)
+|   |   |   nacionalidad = Angoleno: Inscrito (0.0)
+|   |   |   nacionalidad = Brasileno: Graduado (2.0)
+|   |   |   nacionalidad = Caboverdiano: Inscrito (1.0)
+|   |   |   nacionalidad = Colombiano: Inscrito (0.0)
+|   |   |   nacionalidad = Cubano: Inscrito (0.0)
+|   |   |   nacionalidad = Espanol: Inscrito (0.0)
+|   |   |   nacionalidad = Guineano: Inscrito (0.0)
+|   |   |   nacionalidad = Holandes: Inscrito (0.0)
+|   |   |   nacionalidad = Ingles: Inscrito (0.0)
+|   |   |   nacionalidad = Italiano: Inscrito (0.0)
+|   |   |   nacionalidad = Lituano: Inscrito (0.0)
+|   |   |   nacionalidad = Mexicano: Inscrito (0.0)
+|   |   |   nacionalidad = Moldavo: Inscrito (0.0)
+|   |   |   nacionalidad = Mozambiqueo: Inscrito (0.0)
+|   |   |   nacionalidad = Portugues
+|   |   |   |   carrera_curso = Administracion: Inscrito (3.0)
+|   |   |   |   carrera_curso = Administracion_(nocturno): Desercion (1.0)
+|   |   |   |   carrera_curso = Agronomia: Desercion (5.0/1.0)
+|   |   |   |   carrera_curso = Diseno_de_animacion_y_multimedia: Graduado (2.0)
+|   |   |   |   carrera_curso = Diseno_de_comunicacion: Inscrito (3.0/1.0)
+|   |   |   |   carrera_curso = Educacion_basica: Inscrito (4.0/1.0)
+|   |   |   |   carrera_curso = Enfermeria: Desercion (3.0/1.0)
+|   |   |   |   carrera_curso = Enfermeria_veterinaria: Inscrito (9.0/2.0)
+|   |   |   |   carrera_curso = Equinocultura: Inscrito (3.0/1.0)
+|   |   |   |   carrera_curso = Gestion_de_publicidad_y_marketing: Graduado (3.0/1.0)
+|   |   |   |   carrera_curso = Higiene_oral: Desercion (1.0)
+|   |   |   |   carrera_curso = Ingenieria_informatica: Inscrito (3.0)
+|   |   |   |   carrera_curso = Periodismo_y_comunicacion
+|   |   |   |   |   deudor = No: Inscrito (2.0)
+|   |   |   |   |   deudor = Si: Desercion (2.0/1.0)
+|   |   |   |   carrera_curso = Servicio_social: Desercion (2.0)
+|   |   |   |   carrera_curso = Servicio_social_(nocturno): Desercion (1.0)
+|   |   |   |   carrera_curso = Tecnologias_de_produccion_de_biocombustibles: Desercion (1.0)
+|   |   |   |   carrera_curso = Turismo: Desercion (4.0/1.0)
+|   |   |   nacionalidad = Rumano: Inscrito (0.0)
+|   |   |   nacionalidad = Ruso: Inscrito (0.0)
+|   |   |   nacionalidad = Santotomense: Inscrito (0.0)
+|   |   |   nacionalidad = Turco: Inscrito (0.0)
+|   |   |   nacionalidad = Ucraniano: Inscrito (0.0)
+|   matricula_pagos_al_dia = Si
+|   |   asignaturas_2do_semestre_aprobadas <= 5
+|   |   |   asignaturas_2do_semestre_convalidadas <= 2
+|   |   |   |   asignaturas_2do_semestre_inscritas <= 6
+|   |   |   |   |   asignaturas_2do_semestre_aprobadas <= 4
+|   |   |   |   |   |   titulacion_previa = 10o_ano: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = 10o_ano_no_concluido: Graduado (1.0)
+|   |   |   |   |   |   titulacion_previa = 11o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = 12o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Curso_de_especializacion_tecnologica
+|   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 5: Inscrito (12.0/3.0)
+|   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 5
+|   |   |   |   |   |   |   |   id_est <= 338179: Graduado (3.0)
+|   |   |   |   |   |   |   |   id_est > 338179: Inscrito (2.0)
+|   |   |   |   |   |   titulacion_previa = Curso_tecnico_superior_profesional: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Doctorado: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Educacion_basica_2o_ciclo: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Educacion_basica_3er_ciclo
+|   |   |   |   |   |   |   nota_promedio_1er_semestre <= 11: Desercion (3.0/1.0)
+|   |   |   |   |   |   |   nota_promedio_1er_semestre > 11: Graduado (4.0)
+|   |   |   |   |   |   titulacion_previa = Educacion_secundaria
+|   |   |   |   |   |   |   asistencia_diurna_nocturna = Diurno
+|   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 3
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Agricultores_y_trabajadores_calificados_en_agricul: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_hoteleria_comercio_y_otros_servicios: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_servicios_administrativos_y_comercia: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Docentes: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_actividades_intelectuales_y_cient
+|   |   |   |   |   |   |   |   |   |   edad_aprox <= 19.32: Inscrito (4.0)
+|   |   |   |   |   |   |   |   |   |   edad_aprox > 19.32: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_ciencias_fisicas_matematicas: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_finanzas_contabilidad_administrac: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Estudiante: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Nada: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Oficiales_de_las_fuerzas_armadas: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Oficinistas_secretarios_y_personal_de_datos: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Operadores_de_maquinas_e_instalaciones: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otra_situacion: Desercion (3.0/1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_apoyo_administrativo: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_las_fuerzas_armadas: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Personal_administrativo: Inscrito (11.0/2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Profesionales_de_la_salud: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Profesiones_de_las_fuerzas_armadas: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Representantes_del_poder_legislativo_y_ejecutivo: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Sargentos_de_las_fuerzas_armadas: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_de_datos_contabilidad_estadistica_finanz: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_personales_seguridad_y_vigilancia
+|   |   |   |   |   |   |   |   |   |   deudor = No
+|   |   |   |   |   |   |   |   |   |   |   tasa_desempleo_decimal <= 8: Desercion (4.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   tasa_desempleo_decimal > 8: Inscrito (6.0)
+|   |   |   |   |   |   |   |   |   |   deudor = Si: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_en_tecnologias_de_informacion_y_comunicac: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_ciencia_e_ingenieria: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_derecho_ciencias_sociales: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesionales_de_nivel_intermedio: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesiones_de_nivel_intermedio
+|   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 2: Graduado (2.0/1.0)
+|   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 2: Desercion (3.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_calificados_en_industria_construccion: Inscrito (7.0/2.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_cuidado_personal: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_servicios_personales: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_no_calificados
+|   |   |   |   |   |   |   |   |   |   estado_civil = Casado: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   |   estado_civil = Divorciado: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   |   estado_civil = Separado_legalmente: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   |   estado_civil = Soltero: Inscrito (19.0/5.0)
+|   |   |   |   |   |   |   |   |   |   estado_civil = Union_de_hecho: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   |   estado_civil = Viudo: Inscrito (1.0)
+|   |   |   |   |   |   |   |   |   ocupacion_madre = Vendedores: Inscrito (0.0)
+|   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 3
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_inscritas <= 5
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Administracion
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Agricultores_orientados_al_mercado: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Agricultores_y_trabajadores_calificados_en_agricul: Desercion (1.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Asistentes_de_preparacion_de_comidas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Conductores_de_vehiculos_y_operadores_de_equipos_m: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Directores_de_hoteleria_comercio_y_otros_servicios: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Directores_de_servicios_administrativos_y_comercia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Docentes: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Especialistas_en_actividades_intelectuales_y_cient: Inscrito (1.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Especialistas_en_ciencias_fisicas_matematicas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Especialistas_en_finanzas_contabilidad_administrac: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Estudiante: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Ganaderos_pescadores_cazadores: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Nada: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Oficiales_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Oficinistas_secretarios_y_personal_de_datos: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Operadores_de_maquinas_e_instalaciones: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Operadores_de_plantas_fijas_y_maquinas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Otra_situacion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Otro_personal_de_apoyo_administrativo: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Otro_personal_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Personal_administrativo: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Personal_de_proteccion_y_seguridad: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Profesionales_de_la_salud: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Profesiones_de_las_fuerzas_armadas
+|   |   |   |   |   |   |   |   |   |   |   |   evaluaciones_1er_semestre <= 7: Inscrito (2.0)
+|   |   |   |   |   |   |   |   |   |   |   |   evaluaciones_1er_semestre > 7: Graduado (3.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Representantes_del_poder_legislativo_y_ejecutivo: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Sargentos_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Servicios_de_datos_contabilidad_estadistica_finanz: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Servicios_personales_seguridad_y_vigilancia: Graduado (4.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Tecnicos_en_tecnologias_de_informacion_y_comunicac: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Tecnicos_intermedios_en_ciencia_e_ingenieria: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Tecnicos_intermedios_en_derecho_ciencias_sociales: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Tecnicos_y_profesionales_de_nivel_intermedio: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Tecnicos_y_profesiones_de_nivel_intermedio: Graduado (3.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_calificados_en_construccion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_calificados_en_electricidad_y_electro: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_calificados_en_industria_construccion
+|   |   |   |   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_sin_evaluacion <= 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   edad_aprox <= 20.34: Inscrito (10.0/2.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   edad_aprox > 20.34: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_sin_evaluacion > 1: Desercion (2.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_calificados_en_metalurgia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_de_cuidado_personal: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_de_ensamblaje: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_de_servicios_personales: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_en_procesamiento_de_alimentos_madera_: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_no_calificados
+|   |   |   |   |   |   |   |   |   |   |   |   nota_promedio_1er_semestre <= 11: Inscrito (3.0)
+|   |   |   |   |   |   |   |   |   |   |   |   nota_promedio_1er_semestre > 11: Graduado (5.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_no_calificados_en_agricultura: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Trabajadores_no_calificados_en_industria_extractiv: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Vendedores: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   ocupacion_padre = Vendedores_ambulantes_(excepto_alimentos): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Administracion_(nocturno): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Agronomia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Diseno_de_animacion_y_multimedia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Diseno_de_comunicacion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Educacion_basica: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Enfermeria: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Enfermeria_veterinaria
+|   |   |   |   |   |   |   |   |   |   |   id_est <= 15875: Inscrito (2.0)
+|   |   |   |   |   |   |   |   |   |   |   id_est > 15875: Graduado (16.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Equinocultura: Graduado (3.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Gestion_de_publicidad_y_marketing: Graduado (19.0/3.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Higiene_oral: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Ingenieria_informatica: Inscrito (4.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Periodismo_y_comunicacion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Servicio_social: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Servicio_social_(nocturno): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Tecnologias_de_produccion_de_biocombustibles: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   carrera_curso = Turismo: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_inscritas > 5
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Agricultores_y_trabajadores_calificados_en_agricul: Desercion (2.0/1.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_hoteleria_comercio_y_otros_servicios: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Directores_de_servicios_administrativos_y_comercia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Docentes: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_actividades_intelectuales_y_cient
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Azores): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Madeira): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_general
+|   |   |   |   |   |   |   |   |   |   |   |   edad_aprox <= 18.44: Desercion (3.0)
+|   |   |   |   |   |   |   |   |   |   |   |   edad_aprox > 18.44: Inscrito (2.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 2a_fase_contingente_general: Graduado (3.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 3a_fase_contingente_general: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_carrera: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera: Inscrito (1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera_(internacional): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Estudiante_internacional_(licenciatura): Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Mayores_de_23_anos: Desercion (1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b2: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b3: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_612/93: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_854-B/99: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_ciclo_corto: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_otros_cursos_superiores: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_en_especializacion_tecnologica: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Transferencia: Desercion (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_ciencias_fisicas_matematicas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Especialistas_en_finanzas_contabilidad_administrac: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Estudiante
+|   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 4: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 4: Desercion (3.0/1.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Nada: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Oficiales_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Oficinistas_secretarios_y_personal_de_datos: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Operadores_de_maquinas_e_instalaciones: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Otra_situacion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_apoyo_administrativo: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Otro_personal_de_las_fuerzas_armadas: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Personal_administrativo
+|   |   |   |   |   |   |   |   |   |   |   becario = No
+|   |   |   |   |   |   |   |   |   |   |   |   producto_interno_bruto <= 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_convalidadas <= 2
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 4
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   desplazado = No: Inscrito (2.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   desplazado = Si: Desercion (5.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 4: Inscrito (11.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_convalidadas > 2: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   |   |   |   producto_interno_bruto > 1: Graduado (3.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   becario = Si: Desercion (4.0/1.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Profesionales_de_la_salud: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Profesiones_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Representantes_del_poder_legislativo_y_ejecutivo: Inscrito (3.0/1.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Sargentos_de_las_fuerzas_armadas: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_de_datos_contabilidad_estadistica_finanz: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Servicios_personales_seguridad_y_vigilancia
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Azores): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Madeira): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_general: Inscrito (4.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 2a_fase_contingente_general
+|   |   |   |   |   |   |   |   |   |   |   |   tasa_inflacion <= 0: Graduado (8.0/3.0)
+|   |   |   |   |   |   |   |   |   |   |   |   tasa_inflacion > 0: Desercion (4.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 3a_fase_contingente_general: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_carrera: Inscrito (1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera: Graduado (1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera_(internacional): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Estudiante_internacional_(licenciatura): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Mayores_de_23_anos: Desercion (1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b2: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b3: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_612/93: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_854-B/99: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_ciclo_corto: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_otros_cursos_superiores: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_en_especializacion_tecnologica: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Transferencia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_en_tecnologias_de_informacion_y_comunicac: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_ciencia_e_ingenieria: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_intermedios_en_derecho_ciencias_sociales: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesionales_de_nivel_intermedio: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Tecnicos_y_profesiones_de_nivel_intermedio: Graduado (13.0/5.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_calificados_en_industria_construccion
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Azores): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_especial_(Islas_Madeira): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 1a_fase_contingente_general: Inscrito (3.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 2a_fase_contingente_general: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = 3a_fase_contingente_general: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_carrera: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Cambio_de_institucion/carrera_(internacional): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Estudiante_internacional_(licenciatura): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Mayores_de_23_anos: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b2: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_533-A/99_item_b3: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_612/93: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Ordenanza_No_854-B/99: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_ciclo_corto: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_de_otros_cursos_superiores: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Titulados_en_especializacion_tecnologica: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   modalidad_postulacion = Transferencia: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_cuidado_personal: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_de_servicios_personales: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Trabajadores_no_calificados
+|   |   |   |   |   |   |   |   |   |   |   id_est <= 85250: Inscrito (9.0/4.0)
+|   |   |   |   |   |   |   |   |   |   |   id_est > 85250: Graduado (24.0/8.0)
+|   |   |   |   |   |   |   |   |   |   ocupacion_madre = Vendedores: Graduado (0.0)
+|   |   |   |   |   |   |   asistencia_diurna_nocturna = Nocturno
+|   |   |   |   |   |   |   |   desplazado = No
+|   |   |   |   |   |   |   |   |   tasa_desempleo_decimal <= 15
+|   |   |   |   |   |   |   |   |   |   genero = Femenino: Inscrito (18.0)
+|   |   |   |   |   |   |   |   |   |   genero = Masculino
+|   |   |   |   |   |   |   |   |   |   |   evaluaciones_1er_semestre <= 10: Inscrito (6.0)
+|   |   |   |   |   |   |   |   |   |   |   evaluaciones_1er_semestre > 10: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   tasa_desempleo_decimal > 15: Desercion (3.0/1.0)
+|   |   |   |   |   |   |   |   desplazado = Si: Desercion (2.0/1.0)
+|   |   |   |   |   |   titulacion_previa = Educacion_superior_(grado): Graduado (4.0/1.0)
+|   |   |   |   |   |   titulacion_previa = Educacion_superior_(grado_1er_ciclo): Inscrito (1.0)
+|   |   |   |   |   |   titulacion_previa = Educacion_superior_(licenciatura): Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Frecuencia_de_educacion_superior: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Maestria: Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Maestria_(2o_ciclo): Inscrito (0.0)
+|   |   |   |   |   |   titulacion_previa = Otro_(11o_ano): Inscrito (3.0/1.0)
+|   |   |   |   |   asignaturas_2do_semestre_aprobadas > 4
+|   |   |   |   |   |   evaluaciones_2do_semestre <= 6: Graduado (198.0/28.0)
+|   |   |   |   |   |   evaluaciones_2do_semestre > 6
+|   |   |   |   |   |   |   deudor = No
+|   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas <= 3
+|   |   |   |   |   |   |   |   |   estado_civil = Casado: Desercion (5.0/3.0)
+|   |   |   |   |   |   |   |   |   estado_civil = Divorciado: Inscrito (1.0)
+|   |   |   |   |   |   |   |   |   estado_civil = Separado_legalmente: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   estado_civil = Soltero
+|   |   |   |   |   |   |   |   |   |   evaluaciones_1er_semestre <= 12
+|   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_inscritas <= 5: Graduado (10.0/1.0)
+|   |   |   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_inscritas > 5
+|   |   |   |   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre <= 8: Graduado (2.0)
+|   |   |   |   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre > 8: Inscrito (5.0)
+|   |   |   |   |   |   |   |   |   |   evaluaciones_1er_semestre > 12: Inscrito (10.0/2.0)
+|   |   |   |   |   |   |   |   |   estado_civil = Union_de_hecho: Inscrito (0.0)
+|   |   |   |   |   |   |   |   |   estado_civil = Viudo: Inscrito (0.0)
+|   |   |   |   |   |   |   |   asignaturas_1er_semestre_aprobadas > 3: Graduado (370.0/121.0)
+|   |   |   |   |   |   |   deudor = Si
+|   |   |   |   |   |   |   |   desplazado = No
+|   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre <= 7: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre > 7
+|   |   |   |   |   |   |   |   |   |   nota_promedio_2do_semestre <= 13: Graduado (9.0/2.0)
+|   |   |   |   |   |   |   |   |   |   nota_promedio_2do_semestre > 13: Inscrito (3.0/1.0)
+|   |   |   |   |   |   |   |   desplazado = Si
+|   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre <= 9: Desercion (6.0)
+|   |   |   |   |   |   |   |   |   evaluaciones_2do_semestre > 9: Inscrito (3.0)
+|   |   |   |   asignaturas_2do_semestre_inscritas > 6
+|   |   |   |   |   asignaturas_2do_semestre_aprobadas <= 4: Desercion (13.0/6.0)
+|   |   |   |   |   asignaturas_2do_semestre_aprobadas > 4
+|   |   |   |   |   |   genero = Femenino: Inscrito (24.0/3.0)
+|   |   |   |   |   |   genero = Masculino
+|   |   |   |   |   |   |   id_est <= 231427: Desercion (7.0/1.0)
+|   |   |   |   |   |   |   id_est > 231427: Inscrito (3.0)
+|   |   |   asignaturas_2do_semestre_convalidadas > 2
+|   |   |   |   deudor = No: Desercion (22.0/4.0)
+|   |   |   |   deudor = Si: Inscrito (3.0/1.0)
+|   |   asignaturas_2do_semestre_aprobadas > 5
+|   |   |   asignaturas_1er_semestre_aprobadas <= 5
+|   |   |   |   asignaturas_2do_semestre_inscritas <= 6
+|   |   |   |   |   evaluaciones_2do_semestre <= 9: Graduado (97.0/13.0)
+|   |   |   |   |   evaluaciones_2do_semestre > 9
+|   |   |   |   |   |   nivel_educativo_madre = 10o_ano: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 11o_ano_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 12o_ano_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 2o_ano_curso_complementario: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 2o_ciclo_del_curso_general: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 7o_ano_(antiguo): Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 7o_ano_de_escolaridad: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 8o_ano_de_escolaridad: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = 9o_ano_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Curso_complementario_de_bachillerato: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Curso_complementario_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Curso_de_comercio_general: Graduado (3.0/1.0)
+|   |   |   |   |   |   nivel_educativo_madre = Curso_de_contabilidad_y_administracion: Graduado (2.0)
+|   |   |   |   |   |   nivel_educativo_madre = Curso_de_especializacion_tecnologica: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Curso_general_de_administracion_y_comercio: Inscrito (9.0/3.0)
+|   |   |   |   |   |   nivel_educativo_madre = Curso_tecnico_profesional: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Desconocido: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Doctorado: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Educacion_basica_1er_ciclo: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Educacion_basica_2o_ciclo: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Educacion_basica_3er_ciclo: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Educacion_secundaria_12o_ano: Graduado (5.0/1.0)
+|   |   |   |   |   |   nivel_educativo_madre = Educacion_superior_grado: Inscrito (2.0)
+|   |   |   |   |   |   nivel_educativo_madre = Educacion_superior_licenciatura: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Frecuencia_de_educacion_superior: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Maestria: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = No_sabe_leer_ni_escribir: Graduado (0.0)
+|   |   |   |   |   |   nivel_educativo_madre = Otro_11o_ano: Desercion (1.0)
+|   |   |   |   |   |   nivel_educativo_madre = Sabe_leer_sin_4o_ano: Graduado (0.0)
+|   |   |   |   asignaturas_2do_semestre_inscritas > 6
+|   |   |   |   |   necesidades_educativas_especiales = No
+|   |   |   |   |   |   asignaturas_2do_semestre_inscritas <= 8
+|   |   |   |   |   |   |   tasa_inflacion <= 0: Inscrito (30.0/6.0)
+|   |   |   |   |   |   |   tasa_inflacion > 0
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_convalidadas <= 1: Graduado (3.0)
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_convalidadas > 1: Desercion (2.0/1.0)
+|   |   |   |   |   |   asignaturas_2do_semestre_inscritas > 8
+|   |   |   |   |   |   |   tasa_desempleo_decimal <= 8: Graduado (2.0/1.0)
+|   |   |   |   |   |   |   tasa_desempleo_decimal > 8: Desercion (8.0)
+|   |   |   |   |   necesidades_educativas_especiales = Si: Graduado (3.0)
+|   |   |   asignaturas_1er_semestre_aprobadas > 5
+|   |   |   |   evaluaciones_2do_semestre <= 9
+|   |   |   |   |   asignaturas_1er_semestre_sin_evaluacion <= 0: Graduado (1178.0/103.0)
+|   |   |   |   |   asignaturas_1er_semestre_sin_evaluacion > 0
+|   |   |   |   |   |   asignaturas_2do_semestre_convalidadas <= 1: Graduado (22.0/7.0)
+|   |   |   |   |   |   asignaturas_2do_semestre_convalidadas > 1: Desercion (3.0)
+|   |   |   |   evaluaciones_2do_semestre > 9
+|   |   |   |   |   becario = No
+|   |   |   |   |   |   deudor = No
+|   |   |   |   |   |   |   asignaturas_2do_semestre_inscritas <= 13
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas <= 10
+|   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_inscritas <= 12: Graduado (180.0/58.0)
+|   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_inscritas > 12
+|   |   |   |   |   |   |   |   |   |   nota_promedio_2do_semestre <= 11: Desercion (5.0)
+|   |   |   |   |   |   |   |   |   |   nota_promedio_2do_semestre > 11: Inscrito (2.0)
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas > 10: Graduado (56.0/5.0)
+|   |   |   |   |   |   |   asignaturas_2do_semestre_inscritas > 13
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas <= 16
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_inscritas <= 14: Graduado (6.0)
+|   |   |   |   |   |   |   |   |   asignaturas_1er_semestre_inscritas > 14
+|   |   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas <= 12: Desercion (8.0)
+|   |   |   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas > 12
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 10o_ano: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 11o_ano_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 12o_ano_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 2o_ano_curso_complementario: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 2o_ciclo_del_curso_general: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 7o_ano_(antiguo): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 7o_ano_de_escolaridad: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 8o_ano_de_escolaridad: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = 9o_ano_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_complementario_de_bachillerato: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_complementario_no_concluido: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_comercio_general: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_contabilidad_y_administracion: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_especializacion_tecnologica: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_de_estudios_superiores_especializados: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_general_de_administracion_y_comercio: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_tecnico_profesional: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Curso_tecnico_superior_profesional: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Desconocido: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Doctorado: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Doctorado_(3er_ciclo): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_1er_ciclo: Graduado (6.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_2o_ciclo: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_basica_3er_ciclo: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_secundaria_12o_ano: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_grado: Desercion (1.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_grado_(1er_ciclo): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Educacion_superior_licenciatura: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Frecuencia_de_educacion_superior: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Maestria: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Maestria_(2o_ciclo): Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = No_sabe_leer_ni_escribir: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Otro_11o_ano: Graduado (0.0)
+|   |   |   |   |   |   |   |   |   |   |   nivel_educativo_padre = Sabe_leer_sin_4o_ano: Graduado (0.0)
+|   |   |   |   |   |   |   |   asignaturas_2do_semestre_aprobadas > 16: Graduado (11.0)
+|   |   |   |   |   |   deudor = Si
+|   |   |   |   |   |   |   titulacion_previa = 10o_ano: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = 10o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = 11o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = 12o_ano_no_concluido: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Curso_de_especializacion_tecnologica: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Curso_tecnico_superior_profesional: Graduado (2.0/1.0)
+|   |   |   |   |   |   |   titulacion_previa = Doctorado: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Educacion_basica_2o_ciclo: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Educacion_basica_3er_ciclo: Inscrito (3.0)
+|   |   |   |   |   |   |   titulacion_previa = Educacion_secundaria
+|   |   |   |   |   |   |   |   nota_promedio_2do_semestre <= 11
+|   |   |   |   |   |   |   |   |   producto_interno_bruto <= 1: Desercion (2.0)
+|   |   |   |   |   |   |   |   |   producto_interno_bruto > 1: Inscrito (6.0)
+|   |   |   |   |   |   |   |   nota_promedio_2do_semestre > 11
+|   |   |   |   |   |   |   |   |   asistencia_diurna_nocturna = Diurno: Graduado (10.0/1.0)
+|   |   |   |   |   |   |   |   |   asistencia_diurna_nocturna = Nocturno: Inscrito (2.0)
+|   |   |   |   |   |   |   titulacion_previa = Educacion_superior_(grado): Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Educacion_superior_(grado_1er_ciclo): Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Educacion_superior_(licenciatura): Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Frecuencia_de_educacion_superior: Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Maestria: Desercion (1.0)
+|   |   |   |   |   |   |   titulacion_previa = Maestria_(2o_ciclo): Inscrito (0.0)
+|   |   |   |   |   |   |   titulacion_previa = Otro_(11o_ano): Inscrito (0.0)
+|   |   |   |   |   becario = Si: Graduado (94.0/7.0)
+
+Number of Leaves  : 	802
+
+Size of the tree : 	952
+
+
+Time taken to build model: 0.37 seconds
+
+Time taken to perform cross-validation: 0.96 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances        3335               75.2822 %
+Incorrectly Classified Instances      1095               24.7178 %
+Kappa statistic                          0.5838
+Mean absolute error                      0.2146
+Root mean squared error                  0.3646
+Relative absolute error                 52.3226 %
+Root relative squared error             80.5088 %
+Total Number of Instances             4430     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,737    0,097    0,783      0,737    0,759      0,651    0,852     0,720     Desercion
+                 0,909    0,241    0,790      0,909    0,845      0,676    0,865     0,789     Graduado
+                 0,346    0,074    0,506      0,346    0,411      0,318    0,687     0,389     Inscrito
+Weighted Avg.    0,753    0,165    0,737      0,753    0,740      0,603    0,829     0,695     
+
+
+=== Confusion Matrix ===
+
+    a    b    c   <-- classified as
+ 1049  217  157 |    a = Desercion
+   89 2011  112 |    b = Graduado
+  202  318  275 |    c = Inscrito
+
+
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @33a10788
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @33a10788
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @33a10788
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.

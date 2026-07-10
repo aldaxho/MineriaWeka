@@ -1,0 +1,49 @@
+
+=== Classifier model (full training set) ===
+
+RandomForest
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1 -do-not-check-capabilities
+
+Time taken to build model: 1.12 seconds
+
+Time taken to perform cross-validation: 7.33 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances        3343               75.4628 %
+Incorrectly Classified Instances      1087               24.5372 %
+Kappa statistic                          0.5752
+Mean absolute error                      0.2557
+Root mean squared error                  0.3401
+Relative absolute error                 62.3312 %
+Root relative squared error             75.0909 %
+Total Number of Instances             4430     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,750    0,094    0,791      0,750    0,770      0,666    0,910     0,865     Desercion
+                 0,947    0,303    0,757      0,947    0,842      0,665    0,916     0,895     Graduado
+                 0,228    0,037    0,576      0,228    0,326      0,286    0,804     0,475     Inscrito
+Weighted Avg.    0,755    0,188    0,736      0,755    0,726      0,597    0,894     0,810     
+
+
+=== Confusion Matrix ===
+
+    a    b    c   <-- classified as
+ 1067  268   88 |    a = Desercion
+   72 2095   45 |    b = Graduado
+  210  404  181 |    c = Inscrito
+
+
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @161cd475
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @161cd475
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.
+Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @161cd475
+Add --add-opens java.base/java.lang=ALL-UNNAMED as an option after the java command.

@@ -1,0 +1,50 @@
+REPORTE DE LIMPIEZA
+===================
+Filas originales: 4479
+Filas limpias: 4430
+Filas eliminadas por nulos/vacios: 49
+Columnas: 36
+Columna objetivo: variable_objetivo
+
+Nulos por columna:
+- variable_objetivo: 25
+- orden_postulacion: 24
+- genero: 24
+- estado_civil: 1
+- asistencia_diurna_nocturna: 1
+- id_est: 0
+- modalidad_postulacion: 0
+- titulacion_previa: 0
+- nivel_educativo_madre: 0
+- nivel_educativo_padre: 0
+- ocupacion_madre: 0
+- carrera_curso: 0
+- ocupacion_padre: 0
+- desplazado: 0
+- deudor: 0
+- necesidades_educativas_especiales: 0
+- matricula_pagos_al_dia: 0
+- fecha_nacimiento: 0
+- becario: 0
+- nacionalidad: 0
+- estudiante_internacional: 0
+- asignaturas_1er_semestre_convalidadas: 0
+- evaluaciones_1er_semestre: 0
+- asignaturas_1er_semestre_inscritas: 0
+- nota_promedio_1er_semestre: 0
+- asignaturas_1er_semestre_sin_evaluacion: 0
+- asignaturas_2do_semestre_convalidadas: 0
+- asignaturas_1er_semestre_aprobadas: 0
+- asignaturas_2do_semestre_inscritas: 0
+- evaluaciones_2do_semestre: 0
+- nota_promedio_2do_semestre: 0
+- asignaturas_2do_semestre_aprobadas: 0
+- asignaturas_2do_semestre_sin_evaluacion: 0
+- tasa_desempleo_decimal: 0
+- tasa_inflacion: 0
+- producto_interno_bruto: 0
+
+Distribucion de la variable objetivo despues de limpiar:
+- Graduado: 2212
+- Desercion: 1423
+- Inscrito: 795
