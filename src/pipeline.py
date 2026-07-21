@@ -90,6 +90,9 @@ def clean_dataframe(df: pd.DataFrame, target: str) -> tuple[pd.DataFrame, dict[s
     rows_with_null = df.isna().any(axis=1)
     nulls_by_column = df.isna().sum().sort_values(ascending=False)
     clean = df.loc[~rows_with_null].copy()
+    duplicate_rows = clean.duplicated(keep="first")
+    duplicates_removed = int(duplicate_rows.sum())
+    clean = clean.loc[~duplicate_rows].reset_index(drop=True)
 
     for column in clean.columns:
         if column == target or column == "fecha_nacimiento":
@@ -110,6 +113,7 @@ def clean_dataframe(df: pd.DataFrame, target: str) -> tuple[pd.DataFrame, dict[s
         "filas_originales": before,
         "filas_limpias": len(clean),
         "filas_eliminadas_por_nulos": int(rows_with_null.sum()),
+        "filas_eliminadas_por_duplicados": duplicates_removed,
         "columnas": len(clean.columns),
         "nulos_por_columna": nulls_by_column,
         "distribucion_objetivo": clean[target].value_counts(dropna=False),
@@ -123,9 +127,9 @@ def arff_quote(value: object) -> str:
     return f"'{escaped}'"
 
 
-def prepare_weka_dataframe(df: pd.DataFrame, target: str) -> pd.DataFrame:
+def prepare_weka_dataframe(df: pd.DataFrame, target: str, transform_birth_date: bool = True) -> pd.DataFrame:
     weka_df = df.copy()
-    if "fecha_nacimiento" in weka_df.columns:
+    if transform_birth_date and "fecha_nacimiento" in weka_df.columns:
         dates = pd.to_datetime(weka_df["fecha_nacimiento"], format="%d/%m/%Y", errors="coerce")
         if dates.notna().all():
             today = pd.Timestamp(date.today())
@@ -138,8 +142,14 @@ def prepare_weka_dataframe(df: pd.DataFrame, target: str) -> pd.DataFrame:
     return weka_df[columns]
 
 
-def write_arff(df: pd.DataFrame, output_path: Path, relation: str, target: str) -> None:
-    df = prepare_weka_dataframe(df, target)
+def write_arff(
+    df: pd.DataFrame,
+    output_path: Path,
+    relation: str,
+    target: str,
+    transform_birth_date: bool = True,
+) -> None:
+    df = prepare_weka_dataframe(df, target, transform_birth_date)
 
     lines = [f"@relation {normalize_header(relation)}", ""]
     for column in df.columns:
@@ -179,6 +189,7 @@ def write_reports(report: dict[str, object], target: str) -> None:
         f"Filas originales: {report['filas_originales']}",
         f"Filas limpias: {report['filas_limpias']}",
         f"Filas eliminadas por nulos/vacios: {report['filas_eliminadas_por_nulos']}",
+        f"Filas eliminadas por duplicados: {report['filas_eliminadas_por_duplicados']}",
         f"Columnas: {report['columnas']}",
         f"Columna objetivo: {target}",
         "",
@@ -223,6 +234,7 @@ def main() -> None:
     print(f"Filas originales: {report['filas_originales']}")
     print(f"Filas limpias: {report['filas_limpias']}")
     print(f"Filas eliminadas por nulos/vacios: {report['filas_eliminadas_por_nulos']}")
+    print(f"Filas eliminadas por duplicados: {report['filas_eliminadas_por_duplicados']}")
     print(f"Excel: {OUTPUT_DIR / 'datos_limpios.xlsx'}")
     print(f"ARFF: {OUTPUT_DIR / 'datos_limpios.arff'}")
 

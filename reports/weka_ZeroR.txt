@@ -1,40 +1,40 @@
 
 === Classifier model (full training set) ===
 
-ZeroR predicts class value: Graduado
+ZeroR predicts class value: Aprobado
 
-Time taken to build model: 0.1 seconds
+Time taken to build model: 0.11 seconds
 
-Time taken to perform cross-validation: 0.12 seconds
+Time taken to perform cross-validation: 0.01 seconds
 
 
 === Stratified cross-validation ===
 
-Correctly Classified Instances        2212               49.9323 %
-Incorrectly Classified Instances      2218               50.0677 %
+Correctly Classified Instances          21               43.75   %
+Incorrectly Classified Instances        27               56.25   %
 Kappa statistic                          0     
-Mean absolute error                      0.4102
-Root mean squared error                  0.4529
+Mean absolute error                      0.4284
+Root mean squared error                  0.4627
 Relative absolute error                100      %
 Root relative squared error            100      %
-Total Number of Instances             4430     
+Total Number of Instances               48     
 
 
 === Detailed Accuracy By Class ===
 
                  TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
-                 0,000    0,000    ?          0,000    ?          ?        0,499     0,321     Desercion
-                 1,000    1,000    0,499      1,000    0,666      ?        0,499     0,499     Graduado
-                 0,000    0,000    ?          0,000    ?          ?        0,498     0,179     Inscrito
-Weighted Avg.    0,499    0,499    ?          0,499    ?          ?        0,499     0,384     
+                 1,000    1,000    0,438      1,000    0,609      ?        0,441     0,409     Aprobado
+                 0,000    0,000    ?          0,000    ?          ?        0,479     0,202     Inscrito
+                 0,000    0,000    ?          0,000    ?          ?        0,425     0,331     Reprobado
+Weighted Avg.    0,438    0,438    ?          0,438    ?          ?        0,443     0,338     
 
 
 === Confusion Matrix ===
 
-    a    b    c   <-- classified as
-    0 1423    0 |    a = Desercion
-    0 2212    0 |    b = Graduado
-    0  795    0 |    c = Inscrito
+  a  b  c   <-- classified as
+ 21  0  0 |  a = Aprobado
+ 10  0  0 |  b = Inscrito
+ 17  0  0 |  c = Reprobado
 
 
 Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @42f30e0a
